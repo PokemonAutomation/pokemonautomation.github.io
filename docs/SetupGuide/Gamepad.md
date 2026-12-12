@@ -30,10 +30,10 @@ Gamepad input follows the same input locks as keyboard control. After changing f
 | D-pad | D-pad | D-pad | D-pad |
 | Left / right stick click | Left / right stick click | Left / right stick click | L3 / R3 |
 
-This program does not allow you to remap control. Use the remapping from your switch instead
+The table above is the default mapping. To remap a button, select `Nintendo Switch` under program select, then `Framework Settings`, then scroll down to `Gamepad to Controller Mappings`. There are separate tables for the Pro Controller, the left Joy-Con and the right Joy-Con. Pick a different gamepad button in the **Gamepad Button** column of the row you want to change. Check **Unlock entire table (Advanced Mode)** to add rows, or to map one gamepad button to several Switch buttons or to a stick direction. The new mapping applies the next time the console's controller connects.
 
 Home button input might be caught by other program running on your PC, such as Steam. For using home button, you can either use keyboard input or close those programs.
 
-Both sticks work with Pro Controller output. Left Joy-Con output uses the left stick and D-pad. Right Joy-Con output uses the right stick and face buttons.
+The analog sticks cannot be remapped. Both sticks work with Pro Controller output. Left Joy-Con output uses the left stick and D-pad. Right Joy-Con output uses the right stick and face buttons.
 
 Sticks have a 15% radial deadzone. Triggers activate above 20%.
