@@ -5,7 +5,7 @@ Recipes geared toward hunting Humungo/Teensy Paradox pokemon. Please see [Sandwi
 |**Recipe**|**Effects**|**Ingredients**|
 |------|------|-----------|
 |Great Tusk - Humungo #1|Title 3 / Humungo 3 (Ground) / Encounter 3 (Fighting)|4x Herbed Sausage, 1x Ham, 1x Horseradish, 1x Jam, 1x Wasabi, 1x Spicy Herba|
-|Scream Tail - Humungo #1"|Title 2 / Humungo 2 (Fairy) / Encounter 2 (Psychic)|1x Noodles, 2x Tomato, 1x Wasabi, 1x Spicy Herba|
+|Scream Tail - Humungo #1|Title 2 / Humungo 2 (Fairy) / Encounter 2 (Psychic)|1x Noodles, 2x Tomato, 1x Wasabi, 1x Spicy Herba|
 |Scream Tail - Humungo #2|Title 2 / Humungo 2 (Fairy) / Encounter 2 (Psychic)|1x Noodles, 1x Potato Salad, 1x Vinegar, 1x Salty Herba|
 |Brute Bonnet - Humungo #1|Title 2 / Humungo 2 (Grass) / Encounter 2 (Dark)|1x Potato Salad, 2x Lettuce, 1x Wasabi, 1x Spicy Herba|
 |Brute Bonnet - Humungo #2|Title 2 / Humungo 2 (Grass) / Encounter 2 (Dark)|1x Potato Salad, 1x Rice, 1x Jam, 1x Chili Sauce, 1x Salty Herba|
