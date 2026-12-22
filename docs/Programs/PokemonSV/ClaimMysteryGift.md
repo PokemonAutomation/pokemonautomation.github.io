@@ -42,7 +42,7 @@ Don't press `+` to finalize the code.
 ### Keyboard layouts (for Via Code method)
 QWERTY vs AZERTY layout for your Switch.
 
-Only need to adjust the option for Swtich 0. Ignore the options for the other Switches.
+Only need to adjust the option for Switch 0. Ignore the options for the other Switches.
 
 
 ## Credits

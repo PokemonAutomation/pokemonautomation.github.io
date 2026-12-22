@@ -79,7 +79,7 @@ This is the language you are playing in. This needs to be set correctly or the p
 ### Desired Outbreak Pokémon
 
 List all the Outbreak Pokémon you are looking for. The program stop when it finds an outbreak for any of them.
-You can also look for MMO occurance at any area by adding the MMO symbol to the list.
+You can also look for MMO occurrence at any area by adding the MMO symbol to the list.
 
 ### Desired MMO Pokémon
 

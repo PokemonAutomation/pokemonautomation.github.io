@@ -118,7 +118,7 @@ Select the language that matches what you are using in-game. This setting is req
 
 The ball you want to catch your target in.
 
-### Use Terastillization:
+### Use Terastallization:
 
 If checked, will tera your lead Pokemon at the start of battle.
 

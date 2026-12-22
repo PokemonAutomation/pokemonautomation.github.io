@@ -61,7 +61,7 @@ There is a small chance the Arceus may lose to Pearl Clan. To ensure victory, yo
 
 ### Fourth Move on
 
-Let the program use Arceus' fourth move on one of the opponenent's Pokémon to grind their research tasks:
+Let the program use Arceus' fourth move on one of the opponent's Pokémon to grind their research tasks:
 
 - Set the fourth move to be Flamethrower to grind Mamoswine's research task.
 - Set the fourth move to be Rock Smash to grind Avalugg's research task.

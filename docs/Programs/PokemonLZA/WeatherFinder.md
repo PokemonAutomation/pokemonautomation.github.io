@@ -2,7 +2,7 @@
 
 ## Program Description
 
-Reset the day by siting on a bench until the desired weather is found.
+Reset the day by sitting on a bench until the desired weather is found.
 
 ## Settings
 

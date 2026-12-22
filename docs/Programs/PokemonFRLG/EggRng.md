@@ -147,7 +147,7 @@ The Pokémon species to be bred, as determined by the parent species.
 #### Parent Compatibility:
 
 The compatibility of the parents as reported by the Day Care Man, which affects the probability that any frame will generate a held egg. 
-- Parents of different species caught by the same trainer will have low ("don't seemt to like each other") compatibility. 
+- Parents of different species caught by the same trainer will have low ("don't seem to like each other") compatibility. 
 - Parents of the same species caught by the same trainer, or of different species caught by different trainers, will have medium ("seem to get along") compatibility. 
 - Parents of the same species caught by different trainers will have high ("get along very well") compatibility.
 

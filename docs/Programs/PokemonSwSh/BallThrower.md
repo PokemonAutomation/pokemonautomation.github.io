@@ -66,7 +66,7 @@ Example of Trevenant:
 
 | Noteworthy Support Pokémon |   |   |   |
 | --- | --- | --- | --- |
-| Lanturn | Soak | Eerie Impluse | Thunder Wave |
+| Lanturn | Soak | Eerie Impulse | Thunder Wave |
 | Gardevoir | Charm | Thunder Wave | Double Team|
 
    > Methods to reduce damage taken:

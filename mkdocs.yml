@@ -5,13 +5,13 @@ repo_name: PokemonAutomation/ComputerControl
 # If true (default), use_directory_urls convert every md file not named index.md, <path>/<filename>.md, into 
 # <path/<filename>/index.html so the website viewers can use the link <path>/<filename> to view the page,
 # hiding .html extension. But this messes up the image asset links in those md files. In order to view images
-# both on the website and in the Github repo pages, we set use_directory_urls to false so eavery md file
+# both on the website and in the GitHub repo pages, we set use_directory_urls to false so every md file
 # is converted into <path>/<filename>.html. This preserves the folder hierarchy when converted to website. 
 use_directory_urls: false
 
 theme:
   logo: assets/original_logo_no_background.png  # logo shown on webpage
-  favicon: assets/logo.png  # brower tab icon
+  favicon: assets/logo.png  # browser tab icon
   name: material
   features:
     - navigation.tabs
@@ -79,7 +79,7 @@ nav:
   - Developer:
       - Overview: Developer/index.md
       - Knowledge Requirement: Developer/Knowledge.md
-      - How to Use Github: Developer/Git.md
+      - How to Use GitHub: Developer/Git.md
       - Tutorial Button Script: Developer/TutorialMC.md
       - Tutorial Home Sorter: Developer/TutorialCC.md
       - Development Topics: Developer

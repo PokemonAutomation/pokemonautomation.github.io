@@ -35,7 +35,7 @@ This version of the Money Farmer uses a higher paying trainer (double) battle on
 3. The HM Pokétch app is on and the cursor is over Defog.
 3. You have the VS Seeker registered. (and the Dpad shortcut option correctly selected in the program)
 4. Your two leading Pokémon are faster than both the opposing Pokémon.
-5. Your two leading Pokémon must reliably win the battle in one turn by targetting the left* opponent. (consuming 1 PP each)
+5. Your two leading Pokémon must reliably win the battle in one turn by targeting the left* opponent. (consuming 1 PP each)
 6. Every move that you intend to use must have the PP set properly in the program.
 7. Make sure nobody in your party is at risk of leveling up and learning a move or evolving.
 8. You are on foot. (not on your bike)

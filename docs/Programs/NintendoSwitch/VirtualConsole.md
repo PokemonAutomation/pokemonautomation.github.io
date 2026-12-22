@@ -15,7 +15,7 @@ Since all programs in the left panel act as virtual consoles, the actual Virtual
 The Virtual Console is primarily used for two purposes. But really any program can do this:
 
 1. Play your Switch on your computer and/or verify that all the connectivity is working.
-2. View logging information from a native program. (thus superceding the old DeviceLogger)
+2. View logging information from a native program. (thus superseding the old DeviceLogger)
 
 <img src="images/VirtualConsole-0.jpg">
 

@@ -53,7 +53,7 @@ The receiving Switch is the one that will receive the touch-trades for dex-filli
 
 1. The two Switches are in a trade together.
 2. The hosting Switch is on the first (left-most) box of the N boxes that they will exchange.
-3. The receiving Switch is on the box that will be used to faciliate the touch trade.
+3. The receiving Switch is on the box that will be used to facilitate the touch trade.
 4. The cursor on both Switches is on the top-left Pokémon in the box.
 5. The cursor on both Switches is red. (not blue)
 6. Start the program in the game.

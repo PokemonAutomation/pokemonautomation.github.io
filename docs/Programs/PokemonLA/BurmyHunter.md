@@ -52,7 +52,7 @@ Demo Video: https://cdn.discordapp.com/attachments/722200321916534876/9655452371
 **Notes:**
 
 - Currently, the trees been checked only spawn Plant Cloak Burmy but the game allow you to change it's form.
-- In the rare occassion of the program resetting, there's a chance of Pokémon not being selected (defaulting back to items), keep an eye on. 
+- In the rare occasion of the program resetting, there's a chance of Pokémon not being selected (defaulting back to items), keep an eye on. 
 - Upon matching the expectation on what to look for, the program will go back to home screen. Going back to the game, you should be in the battle's Status Info Screen.
 
 

@@ -67,8 +67,8 @@ With battle AI enabled, have 4 strong moves of different types that maximize typ
 
 When to pick each restaurant:
 
-- **Restaurant Le Nah**: You want to farm battle wins for Mable's Research or you want to farm some money but dont have much money-in-hand and dont have Pokémon trained for harder restaurants
-- **Restaurant Le Yeah**: You want to farm some exp but dont have Pokémon trained for harder restaurants
+- **Restaurant Le Nah**: You want to farm battle wins for Mable's Research or you want to farm some money but don't have much money-in-hand and don't have Pokémon trained for harder restaurants
+- **Restaurant Le Yeah**: You want to farm some exp but don't have Pokémon trained for harder restaurants
 - **Restaurant Le Wow**: You want to farm lots of exp and good money. You have some money-in-hand and have leveled up and trained Pokémon
 - **Sushi High Roller**: You want to maximize money farming and/or farm Seeds of Mastery. You have lots of money-in-hand and have relatively leveled and trained Pokémon
 

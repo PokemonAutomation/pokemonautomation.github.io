@@ -49,7 +49,7 @@ Repeatedly catch static encounters until you get the stats you want.
 - The game will reset if it runs out or cannot find the selected Pokeball.
 - Fainted Pokemon will be swapped out.
 - It is recommended to hunt for 0IV only, as all other stats can be bottle capped.
-- This program does not include the former titan Pokemon, Koraidon, Miraidon, Ogrepon, or Terapagos as their IVs and natures are locked.
+- This program does not include the former titan Pokemon, Koraidon, Miraidon, Ogerpon, or Terapagos as their IVs and natures are locked.
 - Raging Bolt, Gouging Fire, Iron Crown, and Iron Boulder are supported for nature only, as they are all IV locked. Make sure to set the IV filters to Anything.
 - For Ursaluna, use [Stats Reset - Bloodmoon Ursaluna](StatsResetBloodmoon.md).
 - In Versions 0.39.4 and below, the program will reset the game if your lead Pokemon faints or if your target is invulnerable (Bounce).

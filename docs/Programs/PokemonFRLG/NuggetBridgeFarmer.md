@@ -40,7 +40,7 @@ Repeatedly lose the battle against the undercover Team Rocket Grunt at the end o
 2. Enter the Cerulean City Pokemon Center.
 3. Use the PC and deposit every Pokemon from your team except one. This should be the lowest level Pokemon you have.
     - We recommend using a level 3 Weedle or Caterpie.
-    - This pokemon must be weak enough to loose the fight every time while spamming the first move.
+    - This pokemon must be weak enough to lose the fight every time while spamming the first move.
 4. Start the program standing in front of Nurse Joy.
 
 <img src="images/NuggetBridgeFarmer-Start.jpg">

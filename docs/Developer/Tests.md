@@ -37,7 +37,7 @@ To try using these tests, the value for "FOLDER" in the json should be set to ".
 Example folder structure:
 ```
 CommandLineTests/                          <- root test folder. This name needs to match the folder specified in "FOLDER"
-- PokemonLA/                               <- test space, ususally which game the test belongs to.
+- PokemonLA/                               <- test space, usually which game the test belongs to.
   - BattleMenuDetector/                    <- test object, name of the class/function/file to test
     - IngoBattleDayTime_True.png           <- test file for BattleMenuDetector. Expected result is True.
     - IngoBattleNightTime_True.png         <- test file for BattleMenuDetector. Expected result is True.
@@ -57,7 +57,7 @@ When running in the test mode, it will go to find each file in the folder recurs
 We assume each file is a test image or other test file. For each file, **it uses the file path to determine which test code to call to run on the test file**.
 
 For example, if the path is `CommandLineTest/PokemonLA/BattleMenuDetector/`, the test framework first finds all the files inside this folder as test files.
-It then finds the corresponding test code `test_pokemonLA_BattleMenuDetector()` declared in [PokemonLA_Tests.h](https://github.com/PokemonAutomation/Arduino-Source/blob/main/SerialPrograms/Source/Tests/PokemonLA_Tests.h) and calls the test function with each test file.
+It then finds the corresponding test code `test_pokemonLA_BattleMenuDetector()` declared in [PokemonLA_Tests.h](https://github.com/PokemonAutomation/Arduino-Source/blob/main/SerialPrograms/Source/VideoGames/PokemonLA/PokemonLA_Tests.h) and calls the test function with each test file.
 To find the test code given a file path, we use a mapping defined as `TEST_MAP` in [TestMap.cpp](https://github.com/PokemonAutomation/Arduino-Source/blob/main/SerialPrograms/Source/Tests/TestMap.cpp).
 
 The expected result for the image should be in the file name at the end. E.g. if you expect the test result on the image should be true, the image name should end with `_True`.
@@ -122,7 +122,7 @@ The test framework calls [`find_test_function(test_space, test_obj_name)`](https
 
 For example, given a path `PokemonLA/BattleMenuDetector/IngoBattleDayTime_True.png`, by extracting `test_space` as "PokemonLA" and `test_obj_name` as "BattleMenuDetector" from the path,
 
-`find_test_function()` returns the test code `test_pokemonLA_BattleMenuDetector()` declared in [PokemonLA_Tests.h](https://github.com/PokemonAutomation/Arduino-Source/blob/main/SerialPrograms/Source/Tests/PokemonLA_Tests.h).
+`find_test_function()` returns the test code `test_pokemonLA_BattleMenuDetector()` declared in [PokemonLA_Tests.h](https://github.com/PokemonAutomation/Arduino-Source/blob/main/SerialPrograms/Source/VideoGames/PokemonLA/PokemonLA_Tests.h).
  
 Internally, `find_test_function()` searches in a map: `std::map<std::string, TestFunction> TEST_MAP` to get the correct test function.
 The key of the map in the above example is "PokemonLA_BattleMenuDetector" (we use "\_" to connect test space and test obj name).

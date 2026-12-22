@@ -11,7 +11,7 @@ Feel free to ask us any questions regarding program development in [our Discord 
 **Development knowledge list:**
 
 - Know how to use a build tool (e.g. CMake, Visual Studio, VS Code, Qt Creator) to build and run a C++ program.
-- Know basic usage of source control tool git and Github.
+- Know basic usage of source control tool git and GitHub.
 - Know basic computer science concepts:
 	- Programming concepts like compiling, linking and libraries.
 	- Algorithm concepts like sorting, recursion, time complexity and parallelism.
@@ -29,9 +29,9 @@ Feel free to ask us any questions regarding program development in [our Discord 
 	- How to debug.
 	- How to search for variable and function definition, declaration and usage.
 	- Write comments and documents.
-	- Other basic coding styles and guildlines like:
+	- Other basic coding styles and guidelines like:
 		- Don't use goto.
 		- Always use {} for if, for and while statements.
 - Know JSON format.
 
-If you are not familiar with contributing open-source code on Github, we have a brief [guide](Git.md).
+If you are not familiar with contributing open-source code on GitHub, we have a brief [guide](Git.md).

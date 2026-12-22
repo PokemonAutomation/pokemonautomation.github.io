@@ -128,7 +128,7 @@ These are advanced settings. You shouldn't need to touch these unless something 
 
 ### Exit Battle Timeout:
 
-After running, wait this long to return to the overworld. The program will resume before this time if it detects that that the battle has ended.
+After running, wait this long to return to the overworld. The program will resume before this time if it detects that the battle has ended.
 
 
 ## Credits

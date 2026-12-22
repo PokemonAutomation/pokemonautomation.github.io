@@ -13,7 +13,7 @@ Check this box if Send Pokémon to boxes is "Automatic". Don't check if Send Pok
 
 ### Egg Fetch Extra Line:
 
-Check this box if fetching eggs from the daycare lady requires an extra line of text. This applies to Japanese, Italian (and possibily others).
+Check this box if fetching eggs from the daycare lady requires an extra line of text. This applies to Japanese, Italian (and possibly others).
 
 ### Fetch Egg Mash Delay:
 
@@ -45,11 +45,11 @@ Delay to bring up the menu when pressing X in the overworld.
 
 ### Game to Home Delay (fast):
 
-Delay from pressing home to entering the the Switch home menu. This affects the speed of date-spamming programs.
+Delay from pressing home to entering the Switch home menu. This affects the speed of date-spamming programs.
 
 ### Game to Home Delay (safe):
 
-Delay from pressing home to entering the the Switch home menu. This affects the speed of date-spamming programs.
+Delay from pressing home to entering the Switch home menu. This affects the speed of date-spamming programs.
 
 ### Home to Game Delay:
 

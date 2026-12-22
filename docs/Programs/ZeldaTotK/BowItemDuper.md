@@ -42,7 +42,7 @@ Here is what your menu should look like before starting the glitch:
 
 ## Troubleshooting
 
-If your duplications are not stable, you will need to calibrate the "Menu Delay" option in the program. It is set to "15" by default, which should work for most folks. **For this glitch to work, the menu must be exited and entered within 3 game ticks which is almost instantenous**, so you have to keep it fairly tight. However, the program can get into an irrecoverable state if it is too tight, so don't make it too small.
+If your duplications are not stable, you will need to calibrate the "Menu Delay" option in the program. It is set to "15" by default, which should work for most folks. **For this glitch to work, the menu must be exited and entered within 3 game ticks which is almost instantaneous**, so you have to keep it fairly tight. However, the program can get into an irrecoverable state if it is too tight, so don't make it too small.
 
 If you're finding that Link is whistling and causing the program to enter that irrecoverable state, **increase the menu delay option**.
 

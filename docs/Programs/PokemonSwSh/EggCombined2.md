@@ -6,7 +6,7 @@
 
 ## Program Description
 
-***(Do not use this program until you are experiented with [EggFetcher2](EggFetcher2.md) and [EggHatcher](EggHatcher.md). This program is very difficult to use and will require understanding of those simpler programs to use properly.)***
+***(Do not use this program until you are experienced with [EggFetcher2](EggFetcher2.md) and [EggHatcher](EggHatcher.md). This program is very difficult to use and will require understanding of those simpler programs to use properly.)***
 
 
 This is the combined egg fetching+hatching program. When used properly, it is nearly as fast as manual hatching.

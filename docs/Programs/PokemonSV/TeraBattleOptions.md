@@ -16,7 +16,7 @@ Programs that use these include:
 
 All programs that need to battle out a Tera raid use the same AI module which use these settings.
 
-**Try to Terastillize:** Try to terastillize if available. Adds 4 seconds per try but can greatly increase win rate.
+**Try to Terastallize:** Try to terastallize if available. Adds 4 seconds per try but can greatly increase win rate.
 
 **Move Table:** Pre-program your Pokémon to use this sequence of moves. When the end of the table is reached, it will repeat the last entry of the table until the battle is won or lost.
 

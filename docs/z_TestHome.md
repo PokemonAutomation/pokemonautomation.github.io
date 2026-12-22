@@ -9,7 +9,7 @@ First order of business is understanding how far into automation you will need t
 | Legends of Arceus | Computer Controlled |
 | Brilliant Diamond & Shining Pearl | Computer Controlled |
 | Sword & Shield | Microcontroller |
-| Sowrd & Shield DLC | Computer Controlled |
+| Sword & Shield DLC | Computer Controlled |
 
 > For a full list of programs go here for [Microcontroller](https://github.com/PokemonAutomation/Microcontroller/blob/master/Wiki/Programs/README.md) and here for [Computer Controlled](https://github.com/PokemonAutomation/ComputerControl/tree/master/Wiki/Programs).
   

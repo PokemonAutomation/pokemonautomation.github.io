@@ -8,7 +8,7 @@ This program will stand in one place and whistle. It will run from all non-shiny
 - When a shiny is encountered, this program will save a video of the encounter.
 - This program will keep track of encounter statistics.
 
-This program is indended for any flying Pokémon that respawn or overworld Pokémon that will consistently charge at you. 
+This program is intended for any flying Pokémon that respawn or overworld Pokémon that will consistently charge at you. 
 For regular overworld Pokémon, use the [overworld bot](ShinyHuntAutonomous-Overworld.md) instead.
 
 [Demo Video.mp4](https://cdn.discordapp.com/attachments/780505858613837835/825027189992718426/2021-03-26_10-14-13.mp4)
@@ -90,7 +90,7 @@ These are advanced settings. You shouldn't need to touch these unless something 
 
 ### Exit Battle Timeout:
 
-After running, wait this long to return to the overworld. The program will resume before this time if it detects that that the battle has ended.
+After running, wait this long to return to the overworld. The program will resume before this time if it detects that the battle has ended.
 
 
 ## Credits
