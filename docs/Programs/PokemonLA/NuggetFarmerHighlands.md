@@ -37,7 +37,7 @@ Note: we have now a more efficient program to earn money and exp: [Tenacity Cand
 **Program Settings:**
 
 1. Video Resolution: 1080p or higher
-2. Audio input is properly setup.
+2. Audio input is properly set up.
 
 **Game Settings:**
 

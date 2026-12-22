@@ -41,14 +41,14 @@ This program will automatically hunt for Regigigas and automatically stop on a s
 
 1. Your lead Pokémon must not be shiny. (this will cause false positive detections)
 2. *The first move on your lead Pokémon must be able to OHKO the Regigigas. (see below)*
-   > **As of this writing, there is only one known way to ensure a OHKO on Regigigas:**
+   > **As of this writing, there is only one known way to ensure an OHKO on Regigigas:**
    > 1. Your Pokémon is fighting type (for STAB).
    > 2. Your Pokémon has only 1 HP. (base power 200) Use the move Endure to help get to 1 HP.
    > 3. Your Pokémon is holding a Choice Band.
    > 4. The move being used is Reversal.
    > 5. Your Pokémon has a very high attack stat. (high base stat + 252 EVs + 31 IV + beneficial nature)
 
-Here is an example of a lead Pokémon that is properly setup to guarantee a OHKO on Regigigas.
+Here is an example of a lead Pokémon that is properly set up to guarantee an OHKO on Regigigas.
 
 <img src="images/ShinyHuntUnattended-Regigigas2-1.jpg" width="400"> <img src="images/ShinyHuntUnattended-Regigigas2-2.jpg" width="400">
 <img src="images/ShinyHuntUnattended-Regigigas2-3.jpg" width="400">

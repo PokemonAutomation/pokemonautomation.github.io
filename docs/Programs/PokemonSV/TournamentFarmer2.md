@@ -17,7 +17,7 @@ Because of the increased difficulty of the tournament after completing DLC2, thi
 
 1. Your party is capable of reliably clearing the tournament by using blind move combinations. (usually just spamming one move)
 2. The last Pokémon Center visited is Mesagoza West. The program will attempt to return to the academy from here if you lose the tournament.
-3. The move selection tables are properly setup.
+3. The move selection tables are properly set up.
 
 ## Recommended Setups:
 

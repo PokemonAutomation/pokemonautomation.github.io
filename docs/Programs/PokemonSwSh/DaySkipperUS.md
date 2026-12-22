@@ -34,7 +34,7 @@ This setup here depends on whether you are on a Switch 1 or a Switch 2.
 1. Screen size: Must be 100% within the Switch settings
 2. System time: Un-synced
 3. The language/region for the Switch must have a date layout of mm/dd/ year/hour/min/AM.
-    1. Unlike the JPN date skipper, you do not need to set the starting the date. However you do need to set the current year correctly.
+    1. Unlike the JPN date skipper, you do not need to set the starting date. However you do need to set the current year correctly.
 4. The [Y-Comm glitch](DateSpam-YCommGlitch.md) must be active.
 5. The console type is set to "Switch 1".
 

@@ -100,7 +100,7 @@ Wired controllers are by far the most stable with a button timing accuracy of < 
 
 ### Wireless:
 
-Wireless controllers are less stable and usually have timing variation on the order of 2-10ms. While they are clean and easy to setup with no additional cabling, wireless controllers are generally less reliable since they are prone to random disconnects and high latencies from wireless interference. Nintendo's complicated (and proprietary) wireless protocol means that 3rd party implementations (including this project) are typically less than perfect and prone to compatibility issues.
+Wireless controllers are less stable and usually have timing variation on the order of 2-10ms. While they are clean and easy to set up with no additional cabling, wireless controllers are generally less reliable since they are prone to random disconnects and high latencies from wireless interference. Nintendo's complicated (and proprietary) wireless protocol means that 3rd party implementations (including this project) are typically less than perfect and prone to compatibility issues.
 
 While wired controllers are better for permanent setups due to their reliability, wireless does have a place for frequent travelers as well as first-time users due to ease of setup.
 

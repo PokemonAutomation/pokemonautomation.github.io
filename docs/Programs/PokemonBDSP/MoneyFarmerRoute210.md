@@ -69,7 +69,7 @@ When the program runs out of PP for a move, it moves to the next move. When, eit
 
 ### Pokemon with Pickup
 
-If you add Pokemon in your party that have the ability Pickup, they will have a 10% chance after each fight to generate an item (Rare candy, Bottle Cap, etc.). For more info on the Pickup ability, check the [Bulbapedia page](https://bulbapedia.bulbagarden.net/wiki/Pickup_(Ability)
+If you add Pokemon in your party that have the ability Pickup, they will have a 10% chance after each fight to generate an item (Rare candy, Bottle Cap, etc.). For more info on the Pickup ability, check the [Bulbapedia page](https://bulbapedia.bulbagarden.net/wiki/Pickup_(Ability))
 
 If you decide to add them in your party, make sure that you select the right slots where they are (if your pokemon is in the top / first slot, select the pokemon in slot 1 to have Pickup, etc.)
 

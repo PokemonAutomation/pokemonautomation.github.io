@@ -16,7 +16,7 @@ This FCE uses text recognition to read the link code from a part of your screen.
 
 This program is useful for fighting your way into extremely busy hosting streams (like on Twitch or Discord) where there are hundreds of other people competing to enter a raid.
 
-Be aware that Video FCE is not for everyone. It is annoying to setup and will likely require a fast computer with two high resolution monitors. But once setup and calibrated, Video FCE is faster than the Clipboard FCE since you no longer need to double-click + CTRL-C. A single click is all that's needed for V-FCE to enter a raid.
+Be aware that Video FCE is not for everyone. It is annoying to set up and will likely require a fast computer with two high resolution monitors. But once set up and calibrated, Video FCE is faster than the Clipboard FCE since you no longer need to double-click + CTRL-C. A single click is all that's needed for V-FCE to enter a raid.
 
 As with all FCE programs, the usual disclaimer applies:
 
@@ -32,7 +32,7 @@ None
 - The code entry pad must be up.
 - The cursor must be over the "1" digit.
 - The code must be clearly visible and large. If you are watching a stream, full screen it. If you are watching a Discord channel, open it in a browser and set the magnification to maximize the size of the screenshot containing the code.
-- The box coordinates are properly setup and include only the raid code. (must be clearly visible with black text on light background)
+- The box coordinates are properly set up and include only the raid code. (must be clearly visible with black text on light background)
 - Start the program.
 
 

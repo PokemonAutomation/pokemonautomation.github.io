@@ -179,7 +179,7 @@ One way to exit the grip menu with a single joycon is to enter horizontal mode. 
 
 If you are using the right joycon, you can exit directly to the Home menu by simply pressing the Home button. This will enter the Home menu with only one joycon (half a controller). So you won't be able to do anything that requires the left half.
 
-Nevertheless, this is the preferred way to setup and enter LGPE for automation.
+Nevertheless, this is the preferred way to set up and enter LGPE for automation.
 
 ### Pairing Behavior:
 

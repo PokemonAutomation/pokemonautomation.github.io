@@ -53,7 +53,7 @@ EVs: 252 Attack, 252 Speed
 - Glacial Lance
 Note: Max out the PP on Glacial Lance and delete all other moves. If it runs out, it can still use Struggle.
 ```
-Note that this sacrifices the Amulet Coin for Choice Specs as this is needed to reliably win. Happy Hour Zoroark can still be used (as does a Smeargle with the same moves), but this will hurt the win-rate due to giving the opponent free turns to setup Trick Room or Light Screen.
+Note that this sacrifices the Amulet Coin for Choice Specs as this is needed to reliably win. Happy Hour Zoroark can still be used (as does a Smeargle with the same moves), but this will hurt the win-rate due to giving the opponent free turns to set up Trick Room or Light Screen.
 
 ## Settings
 
