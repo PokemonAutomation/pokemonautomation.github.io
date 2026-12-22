@@ -76,9 +76,9 @@ The aspect ratio and area ratio of the Waterfill objects are compared with the t
 
 Area ratio requirements are to help reduce false positives between solid vs hollow objects that may have the same outer shape.
 
-RMSD (root mean square deviation) is a single number that summarizes how similar the given Waterfill object is, compared to the template image. The lower the RMSD, the more similar. A lower RMSD theshold means that we are more strict and that the Waterfill object must be more similar to the template.
+RMSD (root mean square deviation) is a single number that summarizes how similar the given Waterfill object is, compared to the template image. The lower the RMSD, the more similar. A lower RMSD threshold means that we are more strict and that the Waterfill object must be more similar to the template.
 
-Note, with area ratio and aspect ratio, each Waterfill object is compared with the Waterfilled template. i.e. Area ratio and aspect ratio values are based on the Waterfill objects. However, RMSD is done on cropped images. Each Waterfill object will produce a cropped image, where the original image will be cropped according to the bounding box of the Waterfill object. The Waterfilled template similarly produces a cropped template image. For each cropped image from the Waterfilll objects, RMSD will be computed in comparison to the cropped template image.
+Note, with area ratio and aspect ratio, each Waterfill object is compared with the Waterfilled template. i.e. Area ratio and aspect ratio values are based on the Waterfill objects. However, RMSD is done on cropped images. Each Waterfill object will produce a cropped image, where the original image will be cropped according to the bounding box of the Waterfill object. The Waterfilled template similarly produces a cropped template image. For each cropped image from the Waterfill objects, RMSD will be computed in comparison to the cropped template image.
 
 ### Creating your own image templates
 
@@ -172,7 +172,7 @@ See the comments in the `WaterfillUtilities.h` header file for more details on h
 - `MapPokeCenterIconMatcher`: the template image that the Waterfill objects are compared against. See the section above for more details on this.
 - `filters`: the color filters for extracting the Waterfill objects.
 - `{min_size, SIZE_MAX}`: the range of acceptable area values for the Waterfill objects.
-- `rmsd_threshold`: the RMSD threshold that each Waterfill object must meet when compared to the template. A lower RMSD theshold means that we are more strict and that the Waterfill object must be more similar to the template.
+- `rmsd_threshold`: the RMSD threshold that each Waterfill object must meet when compared to the template. A lower RMSD threshold means that we are more strict and that the Waterfill object must be more similar to the template.
 - `[&](Kernels::Waterfill::WaterfillObject& object) -> bool {...}`: this is a lambda function that is run on every Waterfill object that successfully matches to the template (i.e. it meets the area ratio, aspect ratio, and RMSD thresholds). In this case, each successful Waterfill object's coordinates are saved as an `ImagePixelBox`, then converted to an `ImageFloatBox`, then saved to `found_locations`, which is a vector of `ImageFloatBox`. Returning false means that template matching operation continues looking for other matches.
 
 # Debugging/testing

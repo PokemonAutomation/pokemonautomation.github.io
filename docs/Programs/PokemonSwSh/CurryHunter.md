@@ -15,14 +15,14 @@ An entire run (cooking curry + attracting the Pokémon) takes around 2 mins 30 s
 
 This program blindly cooks curry forever. With the right berries and ingredients, it will always cook a Charizard class curry, maximizing your odds of getting an encounter. Follow the steps above for a guaranteed Charizard class curry.
 
-1. Stock up on rare berries. I recommand enigma, micle, custap, jaboca and rowap since they can be farmed from berry trees using the [**DateSpam-BerryFarmer**](DateSpam-BerryFarmer.md) program. Three of them, the micle, jaboca and rowap berry, can be farmed in the same tree in the giant's bed, so this is a really good spot to farm them. You can use starf berry if you want, but it's harder to farm.
+1. Stock up on rare berries. I recommend enigma, micle, custap, jaboca and rowap since they can be farmed from berry trees using the [**DateSpam-BerryFarmer**](DateSpam-BerryFarmer.md) program. Three of them, the micle, jaboca and rowap berry, can be farmed in the same tree in the giant's bed, so this is a really good spot to farm them. You can use starf berry if you want, but it's harder to farm.
 2. Buy a lot of rare ingredients. The ones you want to buy are the one you can get from sellers for $2,200, they are Smoke-Poke Tail, Boiled Egg, Fruit Bunch and Moomoo Cheese. The seller near the dojo in the Isle of Armor DLC sell all of them. If he doesn't have them, skipping a day will change the articles he sells you. Large Leek and Fancy Apple can also be used, but they are more annoying to farm.
 
 To cook a Charizard class curry, the bot will use one ingredient and two berries.
 
 In addition to that, you will need a specific party, to make sure you will be able to attract the curry Pokémon. 
 
-1. A party of small and slow Pokémon such as Meltan, Snom is **highly** recommanded. This is to make sure your Pokémon don't come to you too quickly, giving you the time to attract the curry Pokémon. 
+1. A party of small and slow Pokémon such as Meltan, Snom is **highly** recommended. This is to make sure your Pokémon don't come to you too quickly, giving you the time to attract the curry Pokémon. 
 2. You want a full party of 6 Pokémon. This boosts the odds of getting a Pokémon coming to your camp after cooking curry.
 3. You want all of your party Pokémon to have max friendship and max sociability. This also boosts the odds of getting a Pokémon coming to your camp after cooking curry. 
 
@@ -35,7 +35,7 @@ Now, you are ready to cook curry.
 
 ### About Friendship and Sociability:
 
-If you don't feel like bothering with increasing both friendship and sociability, note that cooking curry with your curry hunting team will increase both their friendship and their sociability. But if you reset after each session to save berries and ingredients, you are going to have to increase these at the beginning of each session, and this will actually affect the speed of your hunt. As this is already quite a long hunt, it is **highly** recommanded to max both friendship and sociability. At the time of writing, cooking curry is the only known method to increase your Pokémon's sociability.
+If you don't feel like bothering with increasing both friendship and sociability, note that cooking curry with your curry hunting team will increase both their friendship and their sociability. But if you reset after each session to save berries and ingredients, you are going to have to increase these at the beginning of each session, and this will actually affect the speed of your hunt. As this is already quite a long hunt, it is **highly** recommended to max both friendship and sociability. At the time of writing, cooking curry is the only known method to increase your Pokémon's sociability.
 
 
 ## Settings

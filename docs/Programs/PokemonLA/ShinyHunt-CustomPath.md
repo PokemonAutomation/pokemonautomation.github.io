@@ -43,7 +43,7 @@ Thus the purpose of this program is cover some of the things that cannot be hunt
 1. Text Speed: Fast
 2. Auto-Save: Off
 3. Vertical and Horizontal camera controls are both ***Regular***. Do not set either one to inverted.
-4. Camera sensititivy it at the default value of 3.
+4. Camera sensitivity is at the default value of 3.
 
 
 ## Instructions
@@ -73,7 +73,7 @@ Options include:
 - All arenas.
 - The Diamond and Pearl settlements.
 
-Note that the Colbalt Coastlands arena has an alternate version where it moves to the northwest of the volcano. This allows you to reach the northern area of the map without getting stuck behind the lava.
+Note that the Cobalt Coastlands arena has an alternate version where it moves to the northwest of the volcano. This allows you to reach the northern area of the map without getting stuck behind the lava.
 
 
 ### Custom Path Table

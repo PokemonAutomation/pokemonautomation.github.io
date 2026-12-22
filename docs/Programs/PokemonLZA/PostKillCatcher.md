@@ -37,12 +37,12 @@ This is not a smart program that will automatically stop and notify you when the
 
 ### Pokéball Right-Scrolls
 
-Scoll this many balls to the right. Negative will scroll to the left.
+Scroll this many balls to the right. Negative will scroll to the left.
 
 Keep in mind that each time you reset the game, the ball order will be reset to their natural order. Sorting by favorites does not persist across saves!
 
 
-### Scoll Hold, Scroll Release, Post-Throw Wait
+### Scroll Hold, Scroll Release, Post-Throw Wait
 
 These are timing parameters. You should not need to adjust these.
 

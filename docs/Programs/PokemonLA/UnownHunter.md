@@ -58,7 +58,7 @@ Demo Video: https://cdn.discordapp.com/attachments/722200321916534876/9545290437
 
 <img src="images/UnownHunter-1.jpg">
 
-The program will loop through going from the village to Solaceon Ruins until a shiny is found. There is a chance of a Bronzor/Brozong MMO in the ruins rather than Unowns, the program will keep running regardless. Also, to avoid getting into a battle with Bronzong, the program retuns to the tunnel so it can fly back to the camp.
+The program will loop through going from the village to Solaceon Ruins until a shiny is found. There is a chance of a Bronzor/Brozong MMO in the ruins rather than Unowns, the program will keep running regardless. Also, to avoid getting into a battle with Bronzong, the program returns to the tunnel so it can fly back to the camp.
 
 **Notes:**
 

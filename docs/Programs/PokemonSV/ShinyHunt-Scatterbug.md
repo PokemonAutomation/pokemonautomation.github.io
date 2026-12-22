@@ -77,7 +77,7 @@ WARNING: if you interrupt the program or if the program stops due to a program b
 
 1. You have picniced at least once to clear the picnic tutorial.
 2. You have plenty of sandwich ingredients. (For any ingredient, you need at least 1 more than the required amount to successfully complete the sandwich.)
-3. For best performances, select the default tablecloth for your picnic table. (Light-colored tablecloth may interfere with with video recognition.)
+3. For best performances, select the default tablecloth for your picnic table. (Light-colored tablecloth may interfere with video recognition.)
 
 In sandwich mode, the Sparkling/Title/Encounter preset recipes have a built-in margin for fallen ingredients. It is an intended program feature to drop a few ingredients and still activate the correct sandwich powers.
 

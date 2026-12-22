@@ -39,7 +39,7 @@ NOTE:
 
 ### Tips
 
-The battle AI is same as in [Restraurant Farmer](RestaurantFarmer.md).
+The battle AI is same as in [Restaurant Farmer](RestaurantFarmer.md).
 
 You'll receive 4752 poke dollar (with 3 Gold Canari Plush) each time you beat the Wigglytuff. In one hour, you can battle ~89 rounds, that's roughly **420k per hour**.
 
@@ -75,7 +75,7 @@ This side mission is just located next to Wild Zone 10, so repeatedly battle her
 
 - **Author:** Saͥbͣeͫr👑Ⰰ/naussika
 
-Code for Wigglytuff Farmer heavily relies on [Restraurant Farmer](RestaurantFarmer.md).
+Code for Wigglytuff Farmer heavily relies on [Restaurant Farmer](RestaurantFarmer.md).
 
 
 <hr>

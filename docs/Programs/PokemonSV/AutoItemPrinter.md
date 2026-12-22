@@ -43,7 +43,7 @@ The item printer depletes Pokémon materials and saves after each iteration, be 
 
 ### Number of Rounds to Run
 
-Number of rounds to automate before stopping. Make sure to not set this number too high if you have Pokémon materials you want to save. It is also advised to stop periodically to sell tresure items (Nuggets, etc.) so those don't go to waste when you hit the maximum quantity.
+Number of rounds to automate before stopping. Make sure to not set this number too high if you have Pokémon materials you want to save. It is also advised to stop periodically to sell treasure items (Nuggets, etc.) so those don't go to waste when you hit the maximum quantity.
 
 ## Credits
 

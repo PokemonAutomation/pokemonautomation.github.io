@@ -104,7 +104,7 @@ Once the conditions above are set, start the tournament as usual. In each fight,
 
 The number of tournaments you wish to complete.
 
-### Use Terastillization:
+### Use Terastallization:
 
 If checked, will tera your Pokemon at the start of each battle. Will take much longer to farm tournaments but may be worth the attack boost if your Pokemon isn't specifically built for farming.
 

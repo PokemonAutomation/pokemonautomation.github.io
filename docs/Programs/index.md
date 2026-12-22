@@ -268,10 +268,10 @@ This game cannot be played with a Pro Controller and instead requires the use of
 | [LP Farmer](PokemonSV/LPFarmer.md) {.nowrap} | Farm LP by day skipping Tera raids.                                                            | Video         | All |
 | [Gimmighoul Roaming Farmer](PokemonSV/GimmighoulRoamingFarmer.md) {.nowrap} | Farm roaming Gimmighoul for coins.                              | Video         | All |
 | [Gimmighoul Chest Farmer](PokemonSV/GimmighoulChestFarmer.md) {.nowrap} | Farm chest Gimmighoul for coins.                                    | Video         | All |
-| [Auction Farmer](PokemonSV/AuctionFarmer.md) {.nowrap} | Farm special Pokeballs (now superceded by Item Printer RNG), EV reset berries, feathers | Video      | All |
+| [Auction Farmer](PokemonSV/AuctionFarmer.md) {.nowrap} | Farm special Pokeballs (now superseded by Item Printer RNG), EV reset berries, feathers | Video      | All |
 | [ESP Training](PokemonSV/ESPTraining.md) {.nowrap} | Farm EV reset berries          	                                                        | Video         | All |
-| [Tournament Farmer](PokemonSV/TournamentFarmer.md) {.nowrap} | Farm money (now superceded by Item Printer RNG)                                | Video         | All |
-| [Tournament Farmer 2](PokemonSV/TournamentFarmer2.md) {.nowrap} | Farm money (now superceded by Item Printer RNG)                             | Video         | All |
+| [Tournament Farmer](PokemonSV/TournamentFarmer.md) {.nowrap} | Farm money (now superseded by Item Printer RNG)                                | Video         | All |
+| [Tournament Farmer 2](PokemonSV/TournamentFarmer2.md) {.nowrap} | Farm money (now superseded by Item Printer RNG)                             | Video         | All |
 | [Flying Trial Farmer](PokemonSV/FlyingTrialFarmer.md) {.nowrap} | Farm Blueberry points (BP) with the Flying trial                            | Video         | All |
 | [BBQ Farmer](PokemonSV/BBQSoloFarmer.md) {.nowrap} | Farm Blueberry points (BP) with Blueberry quests                                         | Video + Audio | All |
 | [Material Farmer](PokemonSV/MaterialFarmer.md) {.nowrap} | Farm Happiny dust                                                                  | Video + Audio | All |

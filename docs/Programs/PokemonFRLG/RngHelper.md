@@ -96,7 +96,7 @@ For all gifts/prizes, make sure you have a free spot in your party to allow the 
 | **Hitmonchan / Hitmonlee**<br>- Save facing the Pokéball with your desired choice | [<img src="images//RngHelper-hitmon.jpg" width="600">](images//RngHelper-hitmon.jpg) |
 | **Eevee**<br>- Save facing Eevee's Pokéball | [<img src="images//RngHelper-eevee.jpg" width="600">](images//RngHelper-eevee.jpg) |
 | **Lapras**<br>- Save facing the Silph Co. employee | [<img src="images//RngHelper-lapras.jpg" width="600">](images//RngHelper-lapras.jpg) |
-| **Fossils**<br>- Give a fossil to the scientist at the Cinnabar Lab <br>- Exit and reenter the building <br>- Save next to the scientist | [<img src="images//GiftReset-1.png" width="600">](images//GiftReset1.png) |
+| **Fossils**<br>- Give a fossil to the scientist at the Cinnabar Lab <br>- Exit and reenter the building <br>- Save next to the scientist | [<img src="images//GiftReset-1.png" width="600">](images//GiftReset-1.png) |
 | **Game Corner Prizes**<br>- Have enough coins to purchase your desired prize <br>- Save facing the prize counter | [<img src="images//RngHelper-gamecorner.jpg" width="600">](images//RngHelper-gamecorner.jpg) |
 | **Togepi**<br>- Make sure that you don't have a Repel active <br>- Set your lead Pokémon to something with maximum Friendship <br>- Use your bicycle <br>- Save facing the old man <br>- If you've already shown him a max-friendship Pokémon, but your party was full, use the "Togepi (pre-approved)" option | [<img src="images//RngHelper-togepi.jpg" width="600">](images//RngHelper-togepi.jpg) |
 
@@ -204,7 +204,7 @@ If you've missed your advance frame, you can calibrate your timing using either 
 The number of in-game RNG advances before triggering the gift/encounter. Set this with the help of an external RNG tool.
 These pass at double the rate compared to other consoles, where every frame results in 2 RNG advances.
 If using the Teachy TV, which advances frames at x313 speed, most of your target advances should be passed in-game. 
-*Warning: this value needs to be long enough to accomodate all in-game button presses prior to the gift/encounter*
+*Warning: this value needs to be long enough to accommodate all in-game button presses prior to the gift/encounter*
 
 #### In-Game Calibration (frames):
 

@@ -9,7 +9,7 @@ An example usage is in [PokemonBDSP_MenuDetector.cpp](https://github.com/Pokemon
 `image_stats()` returns a struct `ImageStats` that stores average per-pixel color, pixel color stddev and pixel count on this image. Then it calls `is_white()` declared in [SolidColorTest.h](https://github.com/PokemonAutomation/Arduino-Source/blob/main/SerialPrograms/Source/CommonTools/Images/SolidColorTest.h) to check whether the stats reflect the image is all white.
 
 We also commonly use `is_solid()` in SolidColorTest.h to check whether the image is full of a particular color. 
-For example you can check [PokemonLA_DialogDetector.cpp](https://github.com/PokemonAutomation/Arduino-Source/blob/main/SerialPrograms/Source/PokemonLA/Inference/PokemonLA_DialogDetector.cpp).
+For example you can check [PokemonLA_DialogDetector.cpp](https://github.com/PokemonAutomation/Arduino-Source/blob/main/SerialPrograms/Source/VideoGames/PokemonLA/Inference/PokemonLA_DialogDetector.cpp).
 
 ## Determine Color Thresholds
 

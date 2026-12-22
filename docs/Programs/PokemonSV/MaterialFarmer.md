@@ -44,7 +44,7 @@ This program works by making a sandwich to boost spawns, then repeatedly sending
 
 1. You have picniced at least once to clear the picnic tutorial.
 2. You have plenty of sandwich ingredients. (For any ingredient, you need at least 1 more than the required amount to successfully complete the sandwich.)
-3. For best performances, select the default tablecloth for your picnic table. (Light-colored tablecloth may interfere with with video recognition.)
+3. For best performances, select the default tablecloth for your picnic table. (Light-colored tablecloth may interfere with video recognition.)
 
 Suggested sandwich for Normal Encounter power level 2:
 

@@ -9,7 +9,7 @@ Sometimes we would like to achieve the following actions:
 
 To wait for a visual or audio event, we use `wait_until()`.
 To send some button commands until a visual or audio event happens, we use `run_until()`.
-Both functions are declared in [InferenceRoutines.h](https://github.com/PokemonAutomation/Arduino-Source/blob/main/SerialPrograms/Source/CommonTools/Async/InferenceRoutines.h). An example usage of both functions is in [`mash_A_to_change_region()`](https://github.com/PokemonAutomation/Arduino-Source/blob/main/SerialPrograms/Source/PokemonLA/Programs/PokemonLA_RegionNavigation.cpp).
+Both functions are declared in [InferenceRoutines.h](https://github.com/PokemonAutomation/Arduino-Source/blob/main/SerialPrograms/Source/CommonTools/Async/InferenceRoutines.h). An example usage of both functions is in [`mash_A_to_change_region()`](https://github.com/PokemonAutomation/Arduino-Source/blob/main/SerialPrograms/Source/VideoGames/PokemonLA/Programs/PokemonLA_RegionNavigation.cpp).
 
 ## wait_until()
 
@@ -49,7 +49,7 @@ See `mash_A_to_change_region()` again as an example.
 When `run_until()` returns, if it returns because the button command function finishes, it returns -1.
 Otherwise, it returns the index of the callback object in the `vector` of `PeriodicInferenceCallback` that returns true to stop the loop.
 
-For the usage of an audio inference callback, see [**PokemonLA_UnownFinder**](https://github.com/PokemonAutomation/Arduino-Source/blob/main/SerialPrograms/Source/PokemonLA/Programs/ShinyHunting/PokemonLA_UnownFinder.cpp).
+For the usage of an audio inference callback, see [**PokemonLA_UnownFinder**](https://github.com/PokemonAutomation/Arduino-Source/blob/main/SerialPrograms/Source/VideoGames/PokemonLA/Programs/ShinyHunting/PokemonLA_UnownFinder.cpp).
 
 ## Race Condition
 

@@ -13,11 +13,11 @@ Note it is a non-feedback program because no video or audio detection is used.
 - Build the source code of our [codebase](https://github.com/PokemonAutomation/Arduino-Source/tree/main/SerialPrograms). See the [Git guide](Git.md) for how to download and prepare for source code version control. If successful, you can run the built program **SerialPrograms(.exe)** to run existing automation programs. 
 
 - To write a new program, the easiest way is to study the existing non-feedback program
-[**PokemonLA_BraviaryHeightGlitch**](https://github.com/PokemonAutomation/Arduino-Source/blob/main/SerialPrograms/Source/PokemonLA/Programs/General/PokemonLA_BraviaryHeightGlitch.h).
+[**PokemonLA_BraviaryHeightGlitch**](https://github.com/PokemonAutomation/Arduino-Source/blob/main/SerialPrograms/Source/VideoGames/PokemonLA/Programs/General/PokemonLA_BraviaryHeightGlitch.h).
 The program applys an exploit while the player character rides on Braviary so that the player can gain unlimited height in the overworld.
 See its [Wiki page](../Programs/PokemonLA/BraviaryHeightGlitch.md) on how to use the program.
 
-	- A more complex program example is [**PokemonLA_ApplyGrits**](https://github.com/PokemonAutomation/Arduino-Source/blob/main/SerialPrograms/Source/PokemonLA/Programs/General/PokemonLA_ApplyGrits.h) ([Wiki](../Programs/PokemonLA/ApplyGrits.md)).
+	- A more complex program example is [**PokemonLA_ApplyGrits**](https://github.com/PokemonAutomation/Arduino-Source/blob/main/SerialPrograms/Source/VideoGames/PokemonLA/Programs/General/PokemonLA_ApplyGrits.h) ([Wiki](../Programs/PokemonLA/ApplyGrits.md)).
 
 - Copy the code in **PokemonLA_BraviaryHeightGlitch** to create a new program listed in SerialPrograms/Source/PokemonLA/Programs/ and compile it. If successful, you can run **SerialPrograms** and notice a new program appears under the *LA* panel.
 
@@ -29,4 +29,4 @@ See its [Wiki page](../Programs/PokemonLA/BraviaryHeightGlitch.md) on how to use
 
 - If you find an interesting use case of your script in one of the Pokémon games, you are welcome to submit this script to our team to be used by our users. See the [Git guide](Git.md) for how to submit code.
 
-	- After your new program is accepted to our codebase, there is also a need to write a wiki for the program so that users know how to use it! Our program wiki is actually a Github repo [**ComputerControl**](https://github.com/PokemonAutomation/ComputerControl). Each wiki page is written as a .md file in the repo. It should be fairly easy to learn the .md writing format. You can use the similiar Github development cycle in the [Git guide](Git.md) to submit your new wiki page.
+	- After your new program is accepted to our codebase, there is also a need to write a wiki for the program so that users know how to use it! Our program wiki is actually a GitHub repo [**ComputerControl**](https://github.com/PokemonAutomation/ComputerControl). Each wiki page is written as a .md file in the repo. It should be fairly easy to learn the .md writing format. You can use the similar GitHub development cycle in the [Git guide](Git.md) to submit your new wiki page.

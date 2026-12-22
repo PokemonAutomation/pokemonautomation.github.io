@@ -28,7 +28,7 @@ Redeem and soft reset for a shiny Game Corner prize.
 **Other Setup:**
 
 1. Have 5 Pokemon in your party.
-2. Have enought coins to afford your target.
+2. Have enough coins to afford your target.
 
 ### Instructions
 

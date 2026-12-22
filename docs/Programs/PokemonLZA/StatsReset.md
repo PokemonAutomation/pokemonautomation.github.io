@@ -38,7 +38,7 @@ Catch/receive Pokémon for desired stats.
 
 1. Have full boxes and party slots, you can verify this if you can no longer throw balls at wild Pokémon. <img src="images/StatsReset-AzFloette-FullParty1.jpg">
 2. Proceed with the 15th reward battle against the rival, enter Quasartico Inc. for the first half of the dialog until your rival tries to give you AZ's Floette but can't due to the full box slots. <img src="images/StatsReset-AzFloette-FullParty2.jpg">
-3. **(No longer required after 0.62)** Set the guide pin to Quasartico Inc. so that opening the map from the main menu (X press then Plus press) placecs the cursor right above the Quasartico Inc. fly spot. <img src="images/StatsReset-AzFloette-FlySpot.jpg">
+3. **(No longer required after 0.62)** Set the guide pin to Quasartico Inc. so that opening the map from the main menu (X press then Plus press) places the cursor right above the Quasartico Inc. fly spot. <img src="images/StatsReset-AzFloette-FlySpot.jpg">
 4. Make room on the top left slot in the box system, make sure that this is where the cursor is when opening the box system from the main menu. Have full party slots.
 5. Start the program in game.
 
@@ -56,7 +56,7 @@ Catch/receive Pokémon for desired stats.
 2. Make room on the top left slot in the box system, make sure that this is where the cursor is when opening the box system from the main menu. Have full party slots.
 3. Have a lead Pokémon that knows a move that can OHKO (such as Earthquake) the Meltan and place that move on the right slot (button A).
 4. Set the scrolls to the desired ball for catching in the options.
-5. Start the program in game. **DISCLAIMER:** While Meltan has a decent catch rate when knocked out you should still expect over half of the catches to fail. The program does not consume balls so with enough patience it is theortically possibly to get the Meltan in a rare ball with the desired IVs.
+5. Start the program in game. **DISCLAIMER:** While Meltan has a decent catch rate when knocked out you should still expect over half of the catches to fail. The program does not consume balls so with enough patience it is theoretically possible to get the Meltan in a rare ball with the desired IVs.
 
 **Preparation for Melmetal:**
 
@@ -86,7 +86,7 @@ Note: The Marshadow hunt is time sensitive, it is one of the few programs that i
 1. Having started the quest to capture Marshadow to the point that you can walk and interact with the shadow to start the battle sequence.
 2. Make room on the top left slot in the box system, make sure that this is where the cursor is when opening the box system from the main menu.
 3. Have a lead Pokémon that knows a strong Flying type move and place it in the right slot (button A). Mega Rayquaza with Dragon Ascent is a good choice that does OHKO on most IV spreads that the Marshadow can have, ensure that your Pokémon is capable of mega evolving as part of the setup if you are using one that can.
-4. Fly to the Centrico Pokemon Plaza, wait until it is about the right time frame (dawn) and fly again to place a backup save. Tips on success: you can check the shadow on the court and as it approaches the center perform the fly sequencec to place the backup save, watch the program for a few rounds to ensure you got the right timing.
+4. Fly to the Centrico Pokemon Plaza, wait until it is about the right time frame (dawn) and fly again to place a backup save. Tips on success: you can check the shadow on the court and as it approaches the center perform the fly sequence to place the backup save, watch the program for a few rounds to ensure you got the right timing.
 5. Start the program in game. **DISCLAIMER:** The catch rate isn't great even with a KO, but the reset sequence should be short enough that overall the runtime is within reason but be patient.
 
 **Preparation for Hoopa:**
@@ -114,10 +114,10 @@ The Pokémon you are resetting for.
 
 ### Pokéball Right-Scrolls (if Pokémon requires catching)
 
-Scoll this many balls to the right. Negative will scroll to the left.
+Scroll this many balls to the right. Negative will scroll to the left.
 Keep in mind that each time you reset the game, the ball order will be reset to their natural order. Sorting by favorites does not persist across saves!
 
-### Scoll Hold, Scroll Release, Post-Throw Wait (if Pokémon requires catching)
+### Scroll Hold, Scroll Release, Post-Throw Wait (if Pokémon requires catching)
 
 These are timing parameters. You should not need to adjust these.
 

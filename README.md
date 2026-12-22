@@ -1,6 +1,6 @@
 # pokemonautomation.github.io
 
-This is the repo to build a Github Pages website for the Pokémon Automation project.
+This is the repo to build a GitHub Pages website for the Pokémon Automation project.
 The website hosts introduction to the project, user guide, wiki pages on various automation programs we wrote and so on.
 
 To see the website, go to pokemonautomation.github.io.
@@ -11,7 +11,7 @@ The website is made by converting markdown files (.md) to HTML using MkDocs Mate
 
 ## Website Update
 
-If you are part of the developer team and want to push changes to pokemonautomation.github.io, just push your commit to the main branch. A Github Action on this repo runs at every main branch push to build and publish the website.
+If you are part of the developer team and want to push changes to pokemonautomation.github.io, just push your commit to the main branch. A GitHub Action on this repo runs at every main branch push to build and publish the website.
 
 ## Local Website Development
 
@@ -81,19 +81,19 @@ to build the website into a folder `site/`, which is already ignored by .gitigno
 
 The MkDocs configuration is at [mkdocs.yml](mkdocs.yml).
 
-When the Github Action defined at [.github/workflows/deploy-mkdocs.yml](.github/workflows/deploy-mkdocs.yml) is triggered after a main branch push, it installs mkdocs-material and calls
+When the GitHub Action defined at [.github/workflows/deploy-mkdocs.yml](.github/workflows/deploy-mkdocs.yml) is triggered after a main branch push, it installs mkdocs-material and calls
 ```
 mkdocs gh-deploy --force
 ```
 This MkDocs command builds the website from md files and pushes the generated HTML files to a Git branch called gh-deploy.
 
-This repo is setup on Github to load its gh-deploy branch as the Github Pages.
+This repo is setup on GitHub to load its gh-deploy branch as the GitHub Pages.
 
-This repo must be named as `<organization_name>.github.io` in order for its Github Pages to be hosted at link `<organization_name>.github.io`. Since this project's organization name on Github is "PokemonAutomation", we have the repo name and Github Pages link as we know them.
+This repo must be named as `<organization_name>.github.io` in order for its GitHub Pages to be hosted at link `<organization_name>.github.io`. Since this project's organization name on GitHub is "PokemonAutomation", we have the repo name and GitHub Pages link as we know them.
 
 # CAVEATS on Writing MkDocs Compatible Markdown Files
 
-MkDocs parses markdown files (.md files) slightly differently than how Github renders them.
+MkDocs parses markdown files (.md files) slightly differently than how GitHub renders them.
 
 - For non-numbered lists (starting with "-"), numbered lists ("1. ..."), tables ("|...|") and image tags (`<img src=...>`), you need to add an empty line before them for MkDocs to place them at a new line.
 

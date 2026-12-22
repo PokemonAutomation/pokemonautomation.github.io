@@ -43,7 +43,7 @@ Some available Pokémon to hunt:
 - Zone 1
     - Fletchling and Bunnelby
 - Zone 2
-    - Budew, Binacle, Margikarp and Staryu
+    - Budew, Binacle, Magikarp and Staryu
     - Alpha Magikarp (day) and Alpha Staryu (night)
 - Zone 3
     - Pikachu, Flabébé, Skiddo, Espurr
@@ -78,7 +78,7 @@ For more info regarding Pokémon spawners, check the maps from [Serebii](https:/
 <img src="images/ShinyHunt-WildZoneEntrance-ShalphaMagikarp.png">
 <img src="images/ShinyHunt-WildZoneEntrance-Salamence.png">
 
-Potentially usefull tip: if a Pokémon that should be spawned within 50m does not spawn when running the program, try first moving closer to this spawner to spawn the Pokémon manually without being chased by wild Pokémon, then fast travel back to the entrance and start the program. This is the trick to enable Beldum teleporter hunting in Lysandre Lab. It could help in wild zones as well.
+Potentially useful tip: if a Pokémon that should be spawned within 50m does not spawn when running the program, try first moving closer to this spawner to spawn the Pokémon manually without being chased by wild Pokémon, then fast travel back to the entrance and start the program. This is the trick to enable Beldum teleporter hunting in Lysandre Lab. It could help in wild zones as well.
 
 ## Options
 

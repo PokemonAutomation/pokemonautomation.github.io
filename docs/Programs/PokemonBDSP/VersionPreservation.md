@@ -62,7 +62,7 @@ If the Switch knows there is a new update, run all programs in airplane mode if 
 **Configure Programs to Avoid the Update Window:**
 
 Most of the programs in this project that navigate between the game and the Switch settings will inevitably encounter any game or system update menus.
-Unexpected updates will usually break the running program because the program will trigger the update and restart the Switch. This is especially bad for CFW since they need to hold off firmware updates until the custon firmware itself is updated to support it.
+Unexpected updates will usually break the running program because the program will trigger the update and restart the Switch. This is especially bad for CFW since they need to hold off firmware updates until the custom firmware itself is updated to support it.
 
 To counteract this, there are two options in `Switch -> Framework Settings` that allow the programs to avoid the update menu by inserting an UP+A press.
 
@@ -120,7 +120,7 @@ Thus the importance of having a backup Switch that holds game version that you w
 
 What if you already updated to 1.1.2? Now your options are much more limited and the methods get very ugly.
 
-As menitoned earlier, the Switch remembers the version numbers of every game that has ever been on it. If you ever try to start a game with an earlier version, it flat out refuses to run without updating.
+As mentioned earlier, the Switch remembers the version numbers of every game that has ever been on it. If you ever try to start a game with an earlier version, it flat out refuses to run without updating.
 
 *There is only one known way to fix this (without hacking the Switch * ): **Factory Reset***
 
@@ -141,7 +141,7 @@ If you have saved a game on version 1.1.2 (or any version that's *later* than th
 
 Save files are not backwards compatible so you will not be able to load a save file that was last saved using a later version of the game. This is enforced by the Switch system itself.
 
-If you transfer a save with with a newer game version to a Switch that only has the older version, that Switch will know of the new game version and will block you from starting the game until it is updated. Again the only way to undo this is to factory reset the Switch.
+If you transfer a save with a newer game version to a Switch that only has the older version, that Switch will know of the new game version and will block you from starting the game until it is updated. Again the only way to undo this is to factory reset the Switch.
 
 
 ## Preparation Steps

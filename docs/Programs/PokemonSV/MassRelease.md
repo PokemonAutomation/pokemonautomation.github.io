@@ -9,7 +9,7 @@
 
 Mass release boxes of Pokémon.
 
-<img src="images/MassRelease-0.jpg">
+<img src="images/MassRelease-0.png">
 
 ## Settings
 

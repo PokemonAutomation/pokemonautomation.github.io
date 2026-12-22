@@ -267,7 +267,7 @@ If nothing works, you are not alone! This is a common problem with ESP32 boards.
 - Try switching the USB cable. Make sure it supports data transfer, not just power delivery.
 - If you're using a USB hub, try plugging the USB cable directly into your computer.
 - Ensure the USB cable is connected to the correct port on the ESP32-S3. The two ports are NOT interchangeable. See [Hardware Assembly](#hardware-assembly) above.
-- When plugging in the ESP32, the device should show up in `Device Manger`, under Ports.
+- When plugging in the ESP32, the device should show up in `Device Manager`, under Ports.
 
 ### Problem with flashing ESP32-S3: Download tool shows `FINISH`, but no green progress bar appeared.`
 Ensure the top left checkbox is checked. The top row should be green. Ensure the correct COM is selected, and BAUD is set to 460800. Then try flashing again.
@@ -282,7 +282,7 @@ Try the following:
  - Ensure the USB cables are connected to the correct ports on the ESP32-S3. The two ports are NOT interchangeable. See [Hardware Assembly](#hardware-assembly) above.
  - Try different USB cables and different USB ports. Sometimes it will not flash properly over certain USB ports. Ensure the USB cable supports data transfer.
  - Ensure that the flash tool is in the correct mode (for ESP32-S3). Ensure you selected the correct .bin (for ESP32-S3).
- - If this still fails, review [step 2](#step-2-flash-the-firmware-to-the-esp32) above (Flash the firmware to the ESP32) and ensure that you flashed the firmware properly onto the device.
+ - If this still fails, review [step 3](#step-3-flash-the-firmware-to-the-esp32) above (Flash the firmware to the ESP32) and ensure that you flashed the firmware properly onto the device.
     - When flashing, ensure that the top left checkbox is checked. The top row should be green.
     - Make sure the correct USB port on the ESP32-S3 is connected to the computer. Connect the "COM"/"UART" side to your computer. The ports may be labeled on the board's underside. The port labeled as "OTG" should not be connected to your computer.
   

@@ -7,7 +7,7 @@ If you have any questions regarding the documentation or find any errors in the 
 **Contents:**
 
 - [Requirement of Development Knowledge](Knowledge.md)
-- [Develop Using Github](Git.md)
+- [Develop Using GitHub](Git.md)
 - [Example Tutorial: Button Script](TutorialMC.md)
 - [Example Tutorial: Pokémon Home Sorter](TutorialCC.md)
 - Development Topics

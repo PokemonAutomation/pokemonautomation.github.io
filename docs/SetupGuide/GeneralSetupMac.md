@@ -1,6 +1,6 @@
 # General Setup (macOS)
 
-This section will walk you through setting up everything leading up the the controller.
+This section will walk you through setting up everything leading up to the controller.
 
 ## Step 1: Download the CC programs.
 
@@ -31,7 +31,7 @@ Be sure to download the correct installer for your architecture; if you have App
 
 3. Go to your `Applications` folder and open `SerialPrograms` 
 
-4. You will be greeted with the following warning, click **Done**. This warning is given on any program downloaded on the internet that does not have Apple's official (paid) notarization. This project is unmonitized and the entirety of the macOS installation is open sourced if you wish to vet the program yourself.
+4. You will be greeted with the following warning, click **Done**. This warning is given on any program downloaded on the internet that does not have Apple's official (paid) notarization. This project is unmonetized and the entirety of the macOS installation is open sourced if you wish to vet the program yourself.
 
     <img src="Images/Mac/open-warning.png" width=400 style="display: block; margin: 10px 40px">
 
