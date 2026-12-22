@@ -3,7 +3,7 @@
 ## Program Description
 This is a multi-game version of [AutoHost-Rolling](AutoHost-Rolling.md).
 
-> **Don't use this program until you have used AutoHost-Rolling and are familiar with all its options. This program is significantly more complicated to setup.**
+> **Don't use this program until you have used AutoHost-Rolling and are familiar with all its options. This program is significantly more complicated to set up.**
 
 This program will auto-host across multiple game saves with different user profiles. In short, you specify a list of user profiles and auto-host settings. The program will then run down this list and auto-host each game accordingly. Once it has finished hosting everything on the list, it starts from the beginning again.
 
@@ -94,7 +94,7 @@ This is the [user profile](https://github.com/PokemonAutomation/Microcontroller/
 
 If set to true, the game will load backup save upon soft-reset.
 
-The idea here is to roll forward from the save frame to the shiny frame. Once on the shiny frame (with the desired softlock), you enter and exit the camp to setup a backup save on the shiny frame. That way, you can load the backup save on the shiny frame while leaving the real save safely 3 or more frames before
+The idea here is to roll forward from the save frame to the shiny frame. Once on the shiny frame (with the desired softlock), you enter and exit the camp to set up a backup save on the shiny frame. That way, you can load the backup save on the shiny frame while leaving the real save safely 3 or more frames before
 .
 This option only makes sense when **(Skips = 0)**.
 

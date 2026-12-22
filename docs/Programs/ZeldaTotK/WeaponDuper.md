@@ -1,4 +1,4 @@
-# Shield Surf Item Duper
+# Weapon Duper
 
 This program is for The Legend of Zelda: Tears of the Kingdom. The program is still within the Pokémon Automation program. It does not require video feedback.
 

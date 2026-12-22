@@ -7,7 +7,7 @@ This sys-botbase setup is intended for experienced CFW (custom firmware) Switch 
 
 If you do not have CFW (and are thus starting from scratch), we [recommend going back](../index.md#the-controller-the-computers-hands) and choosing one of the other controller options as they are more reliable than this option. You do not need CFW or sys-botbase to run CC programs. Likewise, the CC programs only use sys-botbase for its controller. It does not touch any of its "hacking" features like reading and modifying game memory.
 
-Since this is intended for existing CFW users, we will not cover how to hack your Switch or to setup CFW.
+Since this is intended for existing CFW users, we will not cover how to hack your Switch or to set up CFW.
 
 Our current sys-botbase support only covers the wired pro controller. So it will not be able to run any LGPE programs.
 
@@ -90,7 +90,7 @@ The default layout is the standard WASD setup for FPS games on the most common Q
 
 If keyboard commands are working (along with video and audio), you are done!
 
-Try clicking on other programs on the sidebar. You will find that all of them are "virtual consoles" that will accept keyboard commands. At the top of every program is a link to the wiki that explains how to setup and use that program.
+Try clicking on other programs on the sidebar. You will find that all of them are "virtual consoles" that will accept keyboard commands. At the top of every program is a link to the wiki that explains how to set up and use that program.
 
 Continue on to [Finishing Up](../index.md#step-4-finishing-up)!
 

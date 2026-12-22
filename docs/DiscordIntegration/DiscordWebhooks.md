@@ -3,7 +3,7 @@
 **Back To:** [Discord Integration](index.md)
 
 
-This section covers how to setup and customize notifications using Discord webhooks.
+This section covers how to set up and customize notifications using Discord webhooks.
 
 Notifications can be useful for various things. For example:
 

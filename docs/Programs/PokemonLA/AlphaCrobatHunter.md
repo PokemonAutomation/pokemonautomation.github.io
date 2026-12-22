@@ -37,7 +37,7 @@ Demo Video: https://cdn.discordapp.com/attachments/755635697737531544/9498823622
 **Program Settings:**
 
 1. Video Resolution: 1080p or higher
-2. Audio input is properly setup.
+2. Audio input is properly set up.
 
 **Game Settings:**
 

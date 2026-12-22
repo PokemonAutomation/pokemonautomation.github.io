@@ -48,7 +48,7 @@ These are the harder setups that are the most similar to the older AVR8 setups (
 
 **Microcontroller:**
 
-None. We don't actually recommend any of the RP2040/RP2350 boards other than the Pico W and Pico 2 W since they are difficult to setup. Therefore, this guide is for people who already have an RP2040/RP2350 board lying around and wish to use it for this project.
+None. We don't actually recommend any of the RP2040/RP2350 boards other than the Pico W and Pico 2 W since they are difficult to set up. Therefore, this guide is for people who already have an RP2040/RP2350 board lying around and wish to use it for this project.
 
 Example boards:
 
@@ -254,7 +254,7 @@ Click on the link for detailed documentation for the controller type. "None" sim
 
 If keyboard commands are working (along with video and audio), you are done!
 
-Try clicking on other programs on the sidebar. You will find that all of them are "virtual consoles" that will accept keyboard commands. At the top of every program is a link to the wiki that explains how to setup and use that program.
+Try clicking on other programs on the sidebar. You will find that all of them are "virtual consoles" that will accept keyboard commands. At the top of every program is a link to the wiki that explains how to set up and use that program.
 
 Continue on to [Finishing Up](../index.md#step-4-finishing-up)!
 

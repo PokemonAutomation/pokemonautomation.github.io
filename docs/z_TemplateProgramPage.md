@@ -2,7 +2,7 @@
 
 ## Program Description
 
-_Text explaining what program is suppose to do._
+_Text explaining what the program is supposed to do._
 
 ### Setup of Settings
 
@@ -16,7 +16,7 @@ _Text explaining what program is suppose to do._
 
 ### Instructions
 
-1. _How to setup menu_
+1. _How to set up menu_
 2. _Where cursor needs to be_
 3. _Where to stand_
 4. _Overworld or menu?_

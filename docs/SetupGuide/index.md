@@ -103,7 +103,7 @@ We recommend avoiding very cheap 4k60 capture cards since they usually false adv
 
 ### The Controller: (the computer's hands)
 
-The controller is the most difficult part to setup because there is no off-the-shelf product that will do it for you.
+The controller is the most difficult part to set up because there is no off-the-shelf product that will do it for you.
 
 While we support quite a few different setups, these are the 3 that we recommend to new users:
 
@@ -112,7 +112,7 @@ While we support quite a few different setups, these are the 3 that we recommend
 | [<img src="Images/PicoW/ControllerSetup-PicoW-USB_small.jpg" width="280">](Images/PicoW/ControllerSetup-PicoW-USB.jpg) | [<img src="Images/ESP32-S3/ControllerSetup-ESP32-S3_small.jpg" width="280">](Images/ESP32-S3/ControllerSetup-ESP32-S3.jpg) | [<img src="Images/sys-botbase/ControllerSetup-sbb_small.jpg" width="280">](Images/sys-botbase/ControllerSetup-sbb.jpg) |
 | **Supported Controller Types:**<br>- NS1: Wireless Pro Controller<br>- NS1: Wireless Left Joycon<br>- NS1: Wireless Right Joycon<br><br><br><br> | **Supported Controller Types:**<br>- HID: Keyboard<br>- NS1: Wired Controller<br>- NS2: Wired Controller<br>- NS1: Wired Pro Controller<br>- NS1: Wired Left Joycon<br>- NS1: Wired Right Joycon | **Supported Controller Types:**<br>- NS1: Wired Controller<br><br><br><br><br><br> |
 | **Recommended Microcontrollers:**<br>- Raspberry Pi Pico W<br>- Raspberry Pi Pico 2 W<br>- ESP32 | **Recommended Microcontrollers:**<br>- ESP32-S3<br><br><br> | **Recommended Microcontrollers:**<br>- None required.<br><br><br> |
-| Cheapest. Easiest to setup.<br>Harder to use after setup. | More Expensive. Harder to setup.<br>Easiest to use after setup. | Requires a hacked Switch running custom firmware (CFW). |
+| Cheapest. Easiest to set up.<br>Harder to use after setup. | More Expensive. Harder to set up.<br>Easiest to use after setup. | Requires a hacked Switch running custom firmware (CFW). |
 | Works on Switch 2. | Works on Switch 2. | Does not work on Switch 2 due to lack of CFW. |
 | Runs nearly all programs - including LGPE.* | Runs all programs - including LGPE.* | Cannot run LGPE.*<br>Runs most other programs. |
 | Slower and less reliable than wired. | Fastest and most reliable. | Identical to wired controllers. |
@@ -129,7 +129,7 @@ These recommendations are not mutually exclusive. Feel free to get multiple setu
 
 | **User Type** | **Recommendation** | **Comments** |
 | --- | --- | --- |
-| You are completely new to automation. | Pico W {.nowrap} | Cheapest. Easiest to setup. |
+| You are completely new to automation. | Pico W {.nowrap} | Cheapest. Easiest to set up. |
 | You are a heavy user of automation with multiple Switches running 24/7. | ESP32-S3 {.nowrap} | Most stable and reliable. No hassle after setup. |
 | You are a frequent traveler. | Pico W or ESP32 {.nowrap} | Fewer cables = less hassle |
 | You are an existing Computer Control user who already has the Arduino/Teensy setup. | ESP32-S3 {.nowrap} | Support for AVR8 controllers (Arduino/Teensy) has been discontinued. |

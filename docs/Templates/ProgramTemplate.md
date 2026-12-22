@@ -27,7 +27,7 @@
 1. Text Speed: Fast
 2. 
 
-<!-- Guid the user on how to setup in game prior to running the program. Party, Location, Items, etc. -->
+<!-- Guide the user on how to set up in game prior to running the program. Party, Location, Items, etc. -->
 **Other Setup:**
 
 1. Setup instruction 

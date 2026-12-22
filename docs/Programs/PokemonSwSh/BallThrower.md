@@ -23,7 +23,7 @@ This program is intended for a very specific use case - to Beast Ball catch lege
 
 ### Initial Setup
 
-This program blindly throws balls without context. Thus the only way it can work is to setup the following:
+This program blindly throws balls without context. Thus the only way it can work is to set up the following:
 
 1. You need to have enough balls to ensure a catch with high probability.
     1. 900+ Beast Balls is recommended

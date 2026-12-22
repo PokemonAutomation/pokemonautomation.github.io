@@ -119,7 +119,7 @@ If set to true, the game will load backup save upon soft-reset.
 > Use this for hosting a soft-locked den
 > This option only makes sense when **Day Skips** is set to zero.
 
-The idea here is to roll forward from the save frame to the shiny frame. Once on the shiny frame (with the desired softlock), you enter and exit the camp to setup a backup save on the shiny frame. That way, you can load the backup save on the shiny frame while leaving the real save safely 3 or more frames before.
+The idea here is to roll forward from the save frame to the shiny frame. Once on the shiny frame (with the desired softlock), you enter and exit the camp to set up a backup save on the shiny frame. That way, you can load the backup save on the shiny frame while leaving the real save safely 3 or more frames before.
 
 ### Catchability:
 

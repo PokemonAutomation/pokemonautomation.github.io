@@ -65,7 +65,7 @@ No. Same reason as above.
 
 ### I'm an old user returning after a long absence. Is my Arduino/Teensy still good?
 
-Not anymore. Please upgrade to the new controllers. They are cheaper, much easier to setup, and more reliable than the old ones with manual UART wiring.
+Not anymore. Please upgrade to the new controllers. They are cheaper, much easier to set up, and more reliable than the old ones with manual UART wiring.
 
 
 ## Technical Questions
@@ -109,7 +109,7 @@ These are collectively the "AVR8 boards" which numerous other projects use. So i
 
 **Background:**
 
-This project started in 2020 with these same AVR8 boards that everyone else was doing. The problem is that AVR8 is extremely old and have reached end-of-life for many vendors. They were also very difficult to setup and use. They were never intended for end-users, yet that is what we tried to push them to be.
+This project started in 2020 with these same AVR8 boards that everyone else was doing. The problem is that AVR8 is extremely old and has reached end-of-life for many vendors. They were also very difficult to set up and use. They were never intended for end-users, yet that is what we tried to push them to be.
 
 In 2025, we finally took the leap and began looking for alternatives. By the end of 2025, we had completely revamped our controller stack with 3 new controller stacks:
 

@@ -58,7 +58,7 @@ Switch(s) Raiding:
 
 ### Default Program Settings
 
-The default program settings are intended to clear a raid in one move. You can adjust the settings to allow to clear a raid in one turn (one move per Switch).
+The default program settings are intended to clear a raid in one move. You can adjust the settings to clear a raid in one turn (one move per Switch).
 
 
 ## Options

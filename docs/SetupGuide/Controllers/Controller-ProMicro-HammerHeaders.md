@@ -8,7 +8,7 @@ This file remains for historical/reference purposes.
 
 The wired controller setup is the most difficult of the setups. Most of you who joined us prior to 2025 will be familiar with this setup.
 
-The Pro Micro is the recommended microcontroller to use for experienced users. It is harder to setup than the Arduino Leonardo, but is smaller in space and cheaper in quantity for automating multiple Switches.
+The Pro Micro is the recommended microcontroller to use for experienced users. It is harder to set up than the Arduino Leonardo, but is smaller in space and cheaper in quantity for automating multiple Switches.
 
 This tutorial will use solderless hammer headers to connect the UART to the Pro Micro. This is a cleaner, but harder setup while still avoiding any soldering.
 

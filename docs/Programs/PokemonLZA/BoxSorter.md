@@ -2,7 +2,7 @@
 
 ## Program Description
 
-This program sort one or more boxes of Pokémon to help your organize your boxes. It can sort based on regional dex number (in the order of Lumiose dex followed by Hyperspace dex), alphaness and shininess.
+This program sorts one or more boxes of Pokémon to help you organize your boxes. It can sort based on regional dex number (in the order of Lumiose dex followed by Hyperspace dex), alphaness and shininess.
 It will skip empty slots and empty boxes. It does not differentiate forms of Pokémon sharing the same dex entry. You will need to organize forms on your own.
 
 The program helps you create your living dex and remove redundant regular and shiny Pokémon:

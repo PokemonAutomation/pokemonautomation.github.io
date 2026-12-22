@@ -16,7 +16,7 @@ This program activates the menu glitch using the strength+fly method. It works o
 
 The method is described here: [https://www.youtube.com/watch?v=bFKOP4hw3ls](https://www.youtube.com/watch?v=bFKOP4hw3ls)
 
-This program can be used to setup the [item cloning program](CloneItemsBoxCopy2.md).
+This program can be used to set up the [item cloning program](CloneItemsBoxCopy2.md).
 
 <img src="images/ActivateMenuGlitch-113-1.jpg">
 

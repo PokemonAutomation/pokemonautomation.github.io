@@ -67,7 +67,7 @@ The default layout is the standard WASD setup for FPS games on the most common Q
 
 If keyboard commands are working (along with video and audio), you are done!
 
-Try clicking on other programs on the sidebar. You will find that all of them are "virtual consoles" that will accept keyboard commands. At the top of every program is a link to the wiki that explains how to setup and use that program.
+Try clicking on other programs on the sidebar. You will find that all of them are "virtual consoles" that will accept keyboard commands. At the top of every program is a link to the wiki that explains how to set up and use that program.
 
 Continue on to [Finishing Up](../index.md#step-4-finishing-up)!
 

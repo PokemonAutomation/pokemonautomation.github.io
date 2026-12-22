@@ -23,7 +23,7 @@ Note: MMO related functionalities are only present in upcoming Program v0.16.
 **Program Settings:**
 
 1. Video Resolution: 1080p or higher
-2. Audio input is properly setup.
+2. Audio input is properly set up.
 3. Game Language is set correctly. This program needs to read the Pokémon names!
 
 **Game Settings:**
