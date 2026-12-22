@@ -78,7 +78,7 @@ FireRed or LeafGreen.
 
 #### Game Language:
 
-The language corresponding the version of the game you're playing. The Japanese version has different seeds than other languages.
+The language corresponding to the version of the game you're playing. The Japanese version has different seeds than other languages.
 
 #### Sound:
 
@@ -88,7 +88,7 @@ The in-game sound setting, either Mono or Stereo. This affects RNG seeds.
 
 #### Starter Species:
 
-The starter of your choice (Bulbasuar, Squirtle, or Charmander).
+The starter of your choice (Bulbasaur, Squirtle, or Charmander).
 
 #### Target Seed:
 
