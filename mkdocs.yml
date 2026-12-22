@@ -64,6 +64,7 @@ nav:
       - PokemonLZA: Programs/PokemonLZA
       - PokemonFRLG: Programs/PokemonFRLG
       - PokemonHome: Programs/PokemonHome
+      - PokemonChampions: Programs/PokemonChampions
       - PokemonPokopia: Programs/PokemonPokopia
       - ZeldaTotK: Programs/ZeldaTotK
   - Controllers:
