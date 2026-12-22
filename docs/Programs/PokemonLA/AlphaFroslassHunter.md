@@ -1,4 +1,4 @@
-# Froslass Hunter
+# Alpha Froslass Hunter
 
 **Related Programs:**
 

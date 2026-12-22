@@ -103,7 +103,7 @@ Back to the [Setup Guide](index.md#step-3-controller-setup).
 - The capture card is not receiving enough power over the USB connection.
 - There are multiple capture cards connected to the same physical USB port on the computer (by means of a hub). (see [multiple capture cards](#multiple-switch-considerations))
 - The USB port is broken or does not provide enough power to the capture card. Try other USB ports.
-- Check your connection is secure for cables and capure card.
+- Check your connection is secure for cables and capture card.
 - The HDMI cable may be broken. Try a new cable.
 
 To rule out possible video capture errors:

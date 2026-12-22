@@ -47,7 +47,7 @@ The higher a rule is in the table, the "outer" or "earlier" the rule applies. e.
 It will have the order: Alpha Chikorita, Chikorita, Alpha Bayleef, Bayleef, ... Basically, the program first sorts Pokémon based on dex numbers. Then
 for each subgroup of Pokémon with the same dex number, sort them by their alphaness.
 
-Each rule also has a "reverse" checkerbox to reverse its ordering. e.g. reversed "Alpha" rule will place Alpha Pokémon at end.
+Each rule also has a "reverse" checkbox to reverse its ordering. e.g. reversed "Alpha" rule will place Alpha Pokémon at end.
 
 ### Output File
 

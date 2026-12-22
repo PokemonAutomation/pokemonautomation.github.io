@@ -43,7 +43,7 @@ This program catches Pokémon the same way as the [Tera Farmer](TeraSelfFarmer.m
 3. You are safe from being attacked by wild Pokémon.
 4. Your lead Pokémon should be able to reliably beat raids by spamming its first move. Pick a move that is strong and has few types resistant to it.
 5. Your ride legendary is already holding the item you wish to clone.
-6. Your ride legendary** is not in the party.
+6. Your ride legendary is not in the party.
 7. Your party has 5 or 6 Pokémon.
 8. Start the program in game.
 

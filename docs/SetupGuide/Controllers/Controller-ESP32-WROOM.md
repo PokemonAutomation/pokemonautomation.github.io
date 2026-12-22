@@ -270,7 +270,7 @@ If nothing works, you are not alone! This is a common problem with ESP32 boards.
 - Try switching the USB cable. Make sure it supports data transfer, not just power delivery.
     - When plugging in the ESP32, the device should show up in `Device Manager`, under Ports.
 
-### Problem with flashing ESP32: Download tool shows `FINISH`, but no green progress bar appeared.`
+### Problem with flashing ESP32: Download tool shows `FINISH`, but no green progress bar appeared.
 Ensure the top left checkbox is checked. The top row should be green. Ensure the correct COM is selected, and BAUD is set to 460800. Then try flashing again.
 
 ### Unable to connect to the ESP32. e.g. stuck on `Connecting...`
