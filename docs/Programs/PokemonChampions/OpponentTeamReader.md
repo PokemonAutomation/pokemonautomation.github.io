@@ -8,7 +8,7 @@ The program reads the 6 Pokémon shown on the right side of the team preview scr
 
 <img src="images/TeamPreview.jpg">
 
-When it is done, it shows a link in the program's options panel. The link opens the [RotomLabs 6v6 Damage Calculator](https://rotomlabs.net/champions/damage-calculator/teams) with the opponent's team already filled in. It guesses each opponent's set from ranked usage, shows who moves first, and warns about Focus Sash.
+When it is done, it shows a link in the program's options panel. The link opens the [RotomLabs 6v6 Damage Calculator](https://rotomlabs.net/champions/damage-calculator/teams) with the opponent's team and the battle format (Singles or Doubles) already filled in. It guesses each opponent's set from ranked usage, shows who moves first, and warns about Focus Sash.
 
 ## Settings
 
@@ -27,7 +27,6 @@ When it is done, it shows a link in the program's options panel. The link opens 
 2. Start the program.
 3. Click the link in the program's options panel to open the calculator in your browser.
 4. The first time, paste your own team into the calculator (Pokémon Showdown format). The site remembers it in your browser.
-5. Choose Singles or Doubles on the site: the program doesn't know which format you are playing.
 
 Run the program again for each battle. It clears the link of the last battle when it starts.
 
@@ -45,6 +44,7 @@ The link to the damage calculator, filled in when the program finishes. It is em
 ## Notes
 
 - **Unknown Pokémon:** A Pokémon the program can't recognize is listed as "(unknown)" and left out of the link. If no Pokémon is recognized at all, the program stops with an error: check that you started it on the team preview screen.
+- **Singles or Doubles:** The program reads the format from the number of Pokémon to select (3 or 4) on the button below your team. If it can't read it, the link leaves the format out: choose it on the site.
 - **Shiny Pokémon** are read as their normal form.
 - **Mega Evolution:** The team preview shows the Pokémon before it Mega Evolves. RotomLabs guesses whether it holds a Mega Stone from ranked usage.
 - **Forms:** Regional forms and forms that change battles (like Rotom's forms) are read exactly. RotomLabs loads forms that only change the look (like Vivillon's patterns) as one form of the species, which battles the same.
