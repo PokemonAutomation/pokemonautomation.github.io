@@ -30,7 +30,7 @@ Farm Blueberry Quests in the Terarium for BP.
 4. Give Nicknames: Off
 5. Send to Boxes: Automatic
 6. Camera Support: Off
-7. Vertical/Horizonal Camera Controls: Regular
+7. Vertical/Horizontal Camera Controls: Regular
 8. Camera Interpolation: Normal
 9. You have done a raid at least once to clear in-game raid guide.
 10. You have made a sandwich at least once to clear to in-game guide.

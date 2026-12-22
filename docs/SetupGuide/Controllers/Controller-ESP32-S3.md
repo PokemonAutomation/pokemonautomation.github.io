@@ -269,7 +269,7 @@ If nothing works, you are not alone! This is a common problem with ESP32 boards.
 - Ensure the USB cable is connected to the correct port on the ESP32-S3. The two ports are NOT interchangeable. See [Hardware Assembly](#hardware-assembly) above.
 - When plugging in the ESP32, the device should show up in `Device Manager`, under Ports.
 
-### Problem with flashing ESP32-S3: Download tool shows `FINISH`, but no green progress bar appeared.`
+### Problem with flashing ESP32-S3: Download tool shows `FINISH`, but no green progress bar appeared.
 Ensure the top left checkbox is checked. The top row should be green. Ensure the correct COM is selected, and BAUD is set to 460800. Then try flashing again.
 
 ### Unable to connect to the ESP32-S3. e.g. stuck on `Connecting...`

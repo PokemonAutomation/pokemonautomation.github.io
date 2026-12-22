@@ -55,7 +55,7 @@ The name of the opponent you choose to battle against. You need to have the full
 ### Pokémon Action Table
 A table where each row sets the moves you want to pick.
 
-It will pick them with the style you chose and if all pokémon that have a move to grind are KO or you ran out of PP, it will use Arceus and spam judgement to finish the battle. Keep in mind is is move ATTEMPTS and you might fail to succeed them (paralysed, confused, sleeping, miss, immunity, etc). Pick an opponent to have the least interference possible.
+It will pick them with the style you chose and if all pokémon that have a move to grind are KO or you ran out of PP, it will use Arceus and spam judgement to finish the battle. Keep in mind it is move ATTEMPTS and you might fail to succeed them (paralysed, confused, sleeping, miss, immunity, etc). Pick an opponent to have the least interference possible.
 
 ## Credits
 

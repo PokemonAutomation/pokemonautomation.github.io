@@ -38,7 +38,7 @@ Area Zero (Part 3 of 3): https://youtu.be/n3G1z2--5Ao
     - Give Nicknames: Off
     - Send to Boxes: Automatic
     - Camera Support: Off
-    - Vertical/Horizonal Camera Controls: Regular
+    - Vertical/Horizontal Camera Controls: Regular
     - Camera Interpolation: Normal
 
 # Team setup instructions for the main story

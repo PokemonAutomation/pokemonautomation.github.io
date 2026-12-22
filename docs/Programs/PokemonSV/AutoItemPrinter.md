@@ -7,7 +7,7 @@
 
 ## Program Description
 
-This program will repeatly operate the Item Printer for a chance at rare items (Stellar Tera Shards, Apricorn Balls, etc.) using the Auto Select function to pick input Pokémon materials.
+This program will repeatedly operate the Item Printer for a chance at rare items (Stellar Tera Shards, Apricorn Balls, etc.) using the Auto Select function to pick input Pokémon materials.
 
 ## Caution
 
