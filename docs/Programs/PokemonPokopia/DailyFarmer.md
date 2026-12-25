@@ -28,13 +28,17 @@ The program collects the daily stamp from Friday to Tuesday, which fills the sta
 
 ## Options
 
+### Stop after Current Reset:
+
+Press this button to stop the program once it has finished the current day.
+
 ### Number of Day Skips to Run:
 
-Stop after this many days. Keep it above 0.
+Stop after this many day skips. With 0, the program runs until you stop it.
 
 ### Collect Stamps:
 
-Collect the daily stamp. Keep this on, since the stamps are the only thing that the program farms at the moment.
+Collect the daily stamp. If you turn this off, the program only changes the date, one week at a time. The stamps are the only thing that it farms at the moment.
 
 ### Go Home when Done:
 
