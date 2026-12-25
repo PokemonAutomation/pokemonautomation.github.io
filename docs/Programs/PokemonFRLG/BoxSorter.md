@@ -9,8 +9,7 @@ Sort consecutive PC boxes in Pokémon FireRed and LeafGreen on Nintendo Switch. 
 !!! note "Beta program"
 Look for **Box Sorter** under **Untested/Beta/WIP** in the FireRed and LeafGreen program list in a beta build.
 
-<!-- Replace this blank image with a screenshot of the Move Pokémon screen. -->
-<img src="images/BoxSorter.png" width="600" alt="Move Pokémon screen">
+<img src="images/BoxSorter.jpg" width="600" alt="Move Pokémon screen">
 
 ---
 
