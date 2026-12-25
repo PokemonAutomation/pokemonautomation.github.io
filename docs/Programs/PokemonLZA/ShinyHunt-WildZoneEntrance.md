@@ -75,7 +75,7 @@ Some available Pokémon to hunt:
 For more info regarding Pokémon spawners, check the maps from [Serebii](https://www.serebii.net/pokearth/lumiosecity/) and [game8](https://game8.co/games/Pokemon-Legends-Z-A/archives/557774).
 
 <img src="images/ShinyHunt-WildZoneEntrance-Zone5.png">
-<img src="images/ShinyHunt-WildZoneEntrance-ShalphaMagikarp.png">
+<img src="images/ShinyHuntLocations/WildZone2-ShalphaMagikarp.png">
 <img src="images/ShinyHunt-WildZoneEntrance-Salamence.png">
 
 Potentially useful tip: if a Pokémon that should be spawned within 50m does not spawn when running the program, try first moving closer to this spawner to spawn the Pokémon manually without being chased by wild Pokémon, then fast travel back to the entrance and start the program. This is the trick to enable Beldum teleporter hunting in Lysandre Lab. It could help in wild zones as well.
