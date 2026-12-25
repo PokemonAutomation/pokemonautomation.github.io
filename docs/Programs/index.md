@@ -43,11 +43,17 @@ Read more about [Controller Performance Categories](../ControllerList.md#control
 | [TurboA](NintendoSwitch/TurboA.md) {.nowrap}                              |     | All |
 | [Turbo Button](NintendoSwitch/TurboButton.md) {.nowrap}                   |     | All |
 | [Turbo Macro](NintendoSwitch/TurboMacro.md) {.nowrap}                     |     | All |
+| [Push Joysticks](NintendoSwitch/PushJoySticks.md) {.nowrap}               |     | All |
 | [Prevent Sleep](NintendoSwitch/PreventSleep.md) {.nowrap}                 |     | All |
 | [Friend Code Adder](NintendoSwitch/FriendCodeAdder.md) {.nowrap}          |     | All |
 | [Friend Delete](NintendoSwitch/FriendDelete.md) {.nowrap}                 |     | All |
 | [Record Keyboard Controller](NintendoSwitch/RecordKeyboardController.md) {.nowrap} |     | All |
 | [Typewriter (Beta)](NintendoSwitch/Typewriter.md) {.nowrap}                  |     | Keyboard Only |
+||
+| **Testing:** |
+| [Box Draw](../Developer/SubImage.md#box-draw-program) {.nowrap}            | Video | --- |
+| [Snapshot Dumper](NintendoSwitch/SnapshotDumper.md) {.nowrap}              | Video | All |
+| [Video Latency Benchmark](NintendoSwitch/VideoLatencyBenchmark.md) {.nowrap} | Video | All |
 
 
 
@@ -55,6 +61,8 @@ Read more about [Controller Performance Categories](../ControllerList.md#control
 
 | **Program** | **Feedback** | **Controllers** |
 | --- | --- | --- |
+| [Pokémon Settings](PokemonHome/PokemonSettings.md) | --- | --- |
+||
 | [Page Swap](PokemonHome/PageSwap.md) {.nowrap}             |       | All |
 | [Box Sorter](PokemonHome/BoxSorter.md) {.nowrap}           | Video | All |
 | [Box Sorter Living Dex](PokemonHome/BoxSorterLivingDex.md) {.nowrap} | Video | All |
@@ -67,7 +75,7 @@ This game cannot be played with a Pro Controller and instead requires the use of
 
 | **Program** | **Feedback** | **Controllers** |
 | --- | --- | --- |
-| Game Settings | --- | --- |
+| [Game Settings](PokemonLGPE/PokemonSettings.md) | --- | --- |
 ||
 | **General:** |
 | [Daily Item Farmer](PokemonLGPE/DailyItemFarmer.md) {.nowrap} | Video         | All |
@@ -107,6 +115,7 @@ This game cannot be played with a Pro Controller and instead requires the use of
 | [Stow-On-Side Farmer](PokemonSwSh/DateSpam-StowOnSideFarmer.md) {.nowrap} |            || All |
 | [Daily Highlight Farmer](PokemonSwSh/DateSpam-DailyHighlightFarmer.md) {.nowrap} |     || All |
 | [Poké Jobs Farmer](PokemonSwSh/DateSpam-PokeJobsFarmer.md) {.nowrap} |                 || All |
+| [Watt Trader Farmer](PokemonSwSh/DateSpam-WattTraderFarmer.md) {.nowrap} | Buy everything from a watt trader | Video | All (Degraded: Wireless) |
 | [Daily Highlight RNG](PokemonSwSh/DailyHighlightRNG.md) {.nowrap} | Use RNG manipulation to get rare items from the daily highlight trader | Video | All (Degraded: Wireless) |
 ||
 | **Den Hunting:** |
@@ -168,7 +177,7 @@ This game cannot be played with a Pro Controller and instead requires the use of
 
 | **Program** | **Feedback** | **Controllers** |
 | --- | --- | --- |
-| Game Settings | --- | --- |
+| [Game Settings](PokemonBDSP/PokemonSettings.md) | --- | --- |
 ||
 | **General:** |
 | [Mass Release](PokemonBDSP/MassRelease.md) {.nowrap}                           |       | All |
@@ -204,6 +213,10 @@ This game cannot be played with a Pro Controller and instead requires the use of
 ||
 | **Glitches (v1.1.2):** |
 | [Activate Menu Glitch (1.1.2)](PokemonBDSP/ActivateMenuGlitch-Poketch.md) {.nowrap} | Video | All |
+||
+| **RNG (Beta):** |
+| [Intro Seed Finder](PokemonBDSP/IntroSeedFinder.md) {.nowrap}                      | Video | All |
+| [State Recovery](PokemonBDSP/StateRecovery.md) {.nowrap}                           | Video | All |
 
 
 
@@ -211,7 +224,7 @@ This game cannot be played with a Pro Controller and instead requires the use of
 
 | **Program** | **Feedback** | **Controllers** |
 | --- | --- | --- |
-| Game Settings | --- | --- |
+| [Game Settings](PokemonLA/PokemonSettings.md) | --- | --- |
 ||
 | **General:** |
 | [Braviary Height Glitch](PokemonLA/BraviaryHeightGlitch.md) {.nowrap}          |               | All |
@@ -251,7 +264,7 @@ This game cannot be played with a Pro Controller and instead requires the use of
 
 | **Program** | **Description** | **Feedback** | **Controllers** |
 | --- | --- | --- | --- |
-| Game Settings | --- | --- | --- |
+| [Game Settings](PokemonSV/PokemonSettings.md) | --- | --- | --- |
 ||
 | **General:** |
 | [Mass Purchase](PokemonSV/MassPurchase.md) {.nowrap} | Purchase items from the shop.                                           | Video         | All |
@@ -324,7 +337,7 @@ See also: [Shiny Hunting Recommendations](PokemonLZA/ShinyHuntRecommendations.md
 
 | **Program** | **Description** | **Feedback** | **Controllers** |
 | --- | --- | --- | --- |
-| Game Settings | --- | --- | --- |
+| [Game Settings](PokemonLZA/PokemonSettings.md) | --- | --- | --- |
 ||
 | **General:** |
 | [Clothing Buyer](PokemonLZA/ClothingBuyer.md) {.nowrap}                         | Purchase clothing from shops.                          | Video         | All |
@@ -365,6 +378,8 @@ See also: [Shiny Hunting Recommendations](PokemonLZA/ShinyHuntRecommendations.md
 
 | **Program** | **Feedback** | **Controllers** |
 | --- | --- | --- |
+| [Game Settings](PokemonFRLG/FRLGSettings.md) | --- | --- |
+||
 | **Farming:** |
 | [Elite Four Farmer (Beta)](PokemonFRLG/EliteFourFarmer.md) {.nowrap}              |  Video           | All |
 | [EV Trainer](PokemonFRLG/EvTrainer.md) {.nowrap}                                  |  Video           | All |
@@ -409,8 +424,11 @@ See also: [Shiny Hunting Recommendations](PokemonLZA/ShinyHuntRecommendations.md
 ## Pokémon Pokopia
 | **Program** | **Feedback** | **Controllers** |
 | --- | --- | --- |
+| [Game Settings](PokemonPokopia/PokemonSettings.md) | --- | --- |
+||
 | **General:** |
 | [Cloud Island Reset](PokemonPokopia/CloudIslandReset.md) {.nowrap}    | Video | All |
+| [Daily Farmer](PokemonPokopia/DailyFarmer.md) {.nowrap}               | Video | All |
 
 
 
@@ -418,6 +436,8 @@ See also: [Shiny Hunting Recommendations](PokemonLZA/ShinyHuntRecommendations.md
 
 | **Program** | **Feedback** | **Controllers** |
 | --- | --- | --- |
+| [Game Settings](ZeldaTotK/TotKSettings.md) | --- | --- |
+||
 | **Glitches (v1.1.1):** |
 | [Bow Item Duper](ZeldaTotK/BowItemDuper.md) {.nowrap}             |                  | All |
 | [Paraglide Item Duper](ZeldaTotK/ParaglideItemDuper.md) {.nowrap} |                  | All |
