@@ -99,31 +99,31 @@ Main Page: [FAQ](FAQ.md)
 
 ## Credits
 
-**Contributors:**
+**Major Contributors:**
 
 - [Kuroneko (mysticial)](https://github.com/Mysticial) - Project founder.
 - [Gin (gin2531)](https://github.com/Gin890) - R&D, Program+Framework development, Qt6, audio, and Mac support.
 - [pifopi (pifopi)](https://github.com/pifopi) - R&D, AutoMaxlair, Program+Framework Development.
-- [MrDonders (conkelders)](https://github.com/ercdndrs) - R&D, AutoMaxLair, pioneer of serial hardware.
 - [denvoros (denvoros)](https://github.com/denvoros) - AI R&D, AutoMaxLair, Build scripts, Mac support.
 - [jw (jw2219)](https://github.com/jw098) - R&D, controllers, Program Development.
-- [kichithewolf (kichithewolf)](https://github.com/kichithewolf) - R&D, Program Development.
 - [Koi (koiffeinated)](https://github.com/Koi-3088) - Discord bot integration, CI, sys-botbase support.
+- [MrDonders (conkelders)](https://github.com/ercdndrs) - R&D, AutoMaxLair, pioneer of serial hardware.
+- [kichithewolf (kichithewolf)](https://github.com/kichithewolf) - R&D, Program Development.
+- [dolphincurry (dolphincurry)](https://github.com/Dalton-V) - R&D, Infra, Program Contributor
+- [Astro (theastrogoth)](https://github.com/theastrogoth) - Program Contributor
 - [Gimikyu (gimikyu_)](https://github.com/Ericzklm) - Mac support, Program development.
 - [SakuraKim (sakurakim9422)](https://github.com/SakuraKimAce) - R&D, Program+Framework Development.
 - [Fye (fyelice)](https://github.com/fyex) - Program Development
 - [Nymphea (aozawa)](https://github.com/NympheaR) - Program Contributor
-- [Astro (theastrogoth)](https://github.com/theastrogoth) - Program Contributor
 - [Icaroto (icaroto)](https://github.com/PhobosLegacy) - Program Contributor
 - [Saber (_tehanu)](https://github.com/naussika) - Program Contributor
-- [dolphincurry (dolphincurry)](https://github.com/Dalton-V) - Program Contributor
 - [Ryder (_ryder)](https://github.com/Ensamma) - Documentation and wiki management.
 - [baboul (baboul29)](https://github.com/mb-baboul) - Program Contributor
 - [joyrida (joyrida)](https://github.com/RickyGrassmuck) - Build scripts and Mac support.
 - Ptamalion (ptamalion) - Program Contributor and Qt6 support.
 - b0bness (b0bness#9479) - Program Contributor
 
-And countless users and testers in the Pokémon Automation Discord Server.
+This is list is not exhaustive as there is a long tail of others. And let's not forget the countless users and testers in the Pokémon Automation Discord Server.
 
 
 
