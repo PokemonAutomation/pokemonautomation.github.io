@@ -8,7 +8,8 @@ Arrange PC boxes into a living dex in Pokémon FireRed and LeafGreen on Nintendo
 !!! note "Beta program"
     Look for **Box Sorter Living Dex** under **Untested/Beta/WIP** in the FireRed and LeafGreen program list in a beta build.
 
-<img src="images/BoxSorterLivingDex.jpg" width="600" alt="Living dex box setup">
+<!-- Replace this blank image with a screenshot of the living dex setup. -->
+<img src="images/BoxSorterLivingDex.png" width="600" alt="Living dex box setup">
 
 ---
 ## Instructions
