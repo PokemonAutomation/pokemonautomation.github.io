@@ -15,6 +15,7 @@ This is a list of all the computer-control programs. To run these programs, you 
 - [Pokémon FireRed and LeafGreen (Nintendo Switch)](#pokemon-firered-and-leafgreen-nintendo-switch)
 - [Pokémon Champions](#pokemon-champions)
 - [Pokémon Pokopia](#pokemon-pokopia)
+- [Pokémon Ruby and Sapphire, Pokemon Emerald (Nintendo Switch)](#pokemon-ruby-and-sapphire-pokemon-emerald-nintendo-switch)
 - [Zelda: Tears of the Kingdom](#zelda-tears-of-the-kingdom)
 
 **Notes:**
@@ -430,7 +431,18 @@ See also: [Shiny Hunting Recommendations](PokemonLZA/ShinyHuntRecommendations.md
 | [Cloud Island Reset](PokemonPokopia/CloudIslandReset.md) {.nowrap}    | Video | All |
 | [Daily Farmer](PokemonPokopia/DailyFarmer.md) {.nowrap}               | Video | All |
 
+## Pokémon Ruby and Sapphire, Pokemon Emerald (Nintendo Switch)
 
+| **Program** | **Feedback** | **Controllers** |
+| --- | --- | --- |
+| **Shiny Hunting (Ruby/Sapphire):** |
+| [Starter Reset](PokemonRSE/AudioStarterReset.md) {.nowrap}                        |  Video + Audio   | All |
+| [Legendary Reset](PokemonRSE/LegendaryReset.md) {.nowrap}                         |  Video + Audio   | All |
+| [Gift Reset](PokemonRSE/GiftReset.md) {.nowrap}                                   |  Video + Audio   | All |
+| **Shiny Hunting (Emerald):** |
+| [Legendary Run Away (Emerald)](PokemonRSE/LegendaryRunAwayEmerald.md) {.nowrap}   |  Video + Audio   | All |
+| [Shiny Hunt - Deoxys](PokemonRSE/ShinyHuntDeoxys.md) {.nowrap}                    |  Video + Audio   | All |
+| [Shiny Hunt - Mew](PokemonRSE/ShinyHuntMew.md) {.nowrap}                          |  Video + Audio   | All |
 
 ## Zelda: Tears of the Kingdom
 
