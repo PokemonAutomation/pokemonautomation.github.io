@@ -20,9 +20,11 @@ Opponent's side:
     Garchomp: not seen yet
 ```
 
-The Pokémon with a `>` are on the field. The state also has, when they are known: stat changes, conditions like confusion, the moves that were used, the item, the Ability, the weather, the terrain, and effects like Trick Room, Tailwind or Stealth Rock.
+The Pokémon with a `>` are on the field. The state also has, when they are known: conditions like confusion, the moves, items and Abilities that each Pokémon showed so far, the weather, the terrain, and effects like Trick Room, Tailwind or Stealth Rock.
 
 An effect can have a number after it, like `Weather: snow 4/5`: it lasts 5 turns, and 4 are left with this one. The program reads it at the top left of the screen while you choose a move. The game shows the effects one after the other, about 3 seconds each. So if you play faster than that, some of them have no number.
+
+`You have to choose the next Pokemon.` means that the game is waiting for you to send out another Pokémon in the middle of a turn: yours fainted, or it left the field, for example with U-turn or Emergency Exit. It isn't in the log when you switch from the menu instead of using a move.
 
 ## Settings
 
@@ -74,12 +76,12 @@ The language of the game. The program needs it to read the battle messages.
 
 ## Notes
 
-- **What it can know:** The program only knows what the game shows. Abilities and items are in the log once a battle message or a popup shows them.
-- **Missed messages:** If something covers the text, like a Switch notification, that message is missing. HP, status and the Pokémon on the field are read again at the start of each turn. Stat changes can't be, so they can be wrong after a missed message.
+- **What it can know:** The program only knows what the game shows. Abilities and items are in the log once a battle message or a popup shows them. It doesn't apply the rules of the game: the state doesn't add up stat changes or layers of Spikes, and doesn't say if an item is gone or if an Ability was replaced. The messages about these are in the log.
+- **Missed messages:** If something covers the text, like a Switch notification, that message is missing. HP, status and the Pokémon on the field are read again at the start of each turn.
 - **Illusion:** The program doesn't handle it. A Zoroark is logged as the Pokémon that it looks like. When the illusion ends, the moves, HP, item and everything else that it showed until then stay on that Pokémon, and aren't moved to Zoroark.
 - **HP when a Pokémon is sent out:** The game only shows its HP right before it changes. So until then, the log has the HP from when it was last seen, or 100% the first time. If it was healed in the meantime, for example by Regenerator, the log shows that as soon as the game does.
-- **Rare effects:** These messages are in the log, but the state doesn't follow what they do: Baton Pass, Shed Tail, Ally Switch, Fling, and moves that swap, copy or invert items or stat changes, like Trick, Power Swap or Topsy-Turvy. A move that is called by another one, like Copycat or Metronome, is listed as a move of that Pokémon.
-- **Doubles:** A Pokémon that is trapped or in love stays so in the state until it leaves the field or a message says that it ended, even if the Pokémon that did it is gone.
+- **Rare effects:** These messages are in the log, but the state doesn't follow what they do: Baton Pass, Shed Tail, Ally Switch and Perish Song. A move that is called by another one, like Copycat or Metronome, or that is used after Transform, is listed as a move of that Pokémon.
+- **Trapped Pokémon:** A Pokémon that is trapped or in love stays so in the state until it leaves the field or a message says that it ended, even if the Pokémon that did it is gone.
 
 ## Credits
 
