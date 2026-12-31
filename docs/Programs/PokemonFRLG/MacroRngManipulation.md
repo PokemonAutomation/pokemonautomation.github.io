@@ -1,6 +1,6 @@
 # Macro RNG Manipulation
 
-***The dev team is actively working on a dedicated RNG Manipulation program. As we want to deliver the best possible experience, development and testing take time. In the meantime, we hope this community macro guide helps bridge the gap.***
+***Pokémon Automation now has dedicated RNG Manipulation programs, see [Getting Started with Automated RNG Manipulation](./RngManipulationGuide.md). This community guide covers the macro-assisted approach.***
 
 RNG Manipulation in the Nintendo Switch version of **Pokémon Fire Red & Leaf Green** allows you to control which Pokémon you encounter, including their IVs, nature, and shininess. This guide covers the macro-assisted approach to RNG manipulation, which uses computer-timed button presses for greater precision than doing it by hand.
 
