@@ -48,7 +48,7 @@ A precision timer built for Pokémon RNG manipulation. Used to hit your target i
 Finds your possible Secret IDs by brute-forcing combinations based on your Trainer ID and known encounters.
 
 **[Decimal to Hexadecimal Converter](https://www.rapidtables.com/convert/number/decimal-to-hex.html)**
-Converts decimal seed values to hex for input into other tools. Any converter will work — this is the one used in the starter video above.
+Converts decimal seed values to hex for input into other tools. Any converter will work — this is the one used in the starter video above. The [Aarrange converter](https://aarrange.com/decimal-to-hex) takes a whole list of seeds at once, one per line.
 
 ---
 
