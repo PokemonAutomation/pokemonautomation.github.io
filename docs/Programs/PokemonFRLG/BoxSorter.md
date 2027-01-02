@@ -44,7 +44,7 @@ Use [Box Sorter Living Dex](BoxSorterLivingDex.md) to reserve a slot for each sp
 
 #### Game Language
 
-Choose the language of your game so the program can read Pokémon species names. Supported languages are English (default), Japanese, Spanish, French, German, and Italian.
+Choose the language of your game so the program can read Pokémon species names, natures, and abilities. Supported languages are English (default), Japanese, Spanish, French, German, and Italian.
 
 #### Number of Boxes to Sort
 
@@ -54,16 +54,19 @@ Choose 1 to 14 boxes, starting with the current box and continuing to the right.
 
 Add at least one rule. Rules apply from top to bottom, and later rows break ties. For example, with **Dex Number** above **Level**, the program orders Pokémon by species and puts lower-level Pokémon first within each species. Check **Reverse** on a row to reverse that rule's order. Any ties left after the last rule are sorted by National Dex number.
 
-| Rule                              | Default order                       |
-| --------------------------------- | ----------------------------------- |
-| Dex Number                        | Lowest National Dex number first.   |
-| Level                             | Lowest level first.                 |
-| Gender (Male, Female, Genderless) | Male, then female, then genderless. |
-| Shiny                             | Shiny Pokémon first.                |
-| Ball Type                         | Alphabetical by Poké Ball name.     |
+| Rule                              | Default order                         |
+| --------------------------------- | ------------------------------------- |
+| Dex Number                        | Lowest National Dex number first.     |
+| Level                             | Lowest level first.                   |
+| Gender (Male, Female, Genderless) | Male, then female, then genderless.   |
+| Shiny                             | Shiny Pokémon first.                  |
+| Ball Type                         | Alphabetical by Poké Ball name.       |
+| Nature                            | Alphabetical by English nature name.  |
+| Ability                           | Alphabetical by English ability name. |
 
-!!! info "Shiny and Ball Type add summary checks"
-Either rule makes the program read both shininess and ball type from each Pokémon's summary. This adds a considerable amount of time to the program.
+!!! info "Rules that read the summary"
+**Shiny**, **Ball Type**, **Nature**, and **Ability** open each Pokémon's summary. The sorter reads shininess, ball type, and nature together on page 1.
+The sorter opens page 2 only when **Ability** is selected, which adds time to the scan.
 
 ### Output and Notifications
 
