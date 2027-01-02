@@ -4,7 +4,7 @@
 
 ## Program Description
 
-Arrange Pokémon in HOME according to a living dex template. The program scans both the living dex boxes and a separate range of reject boxes for matches. Missing Pokémon leave empty slots in the template. Duplicates and other Pokémon that do not fit the template go to the reject boxes as space allows.
+Arrange Pokémon in HOME according to a living dex template. The program scans both the living dex boxes and a separate range of reject boxes for matches. It confirms the **Check Summary** selection before opening a summary, pickup when the hand appears at the source slot, and placement when the arrow returns at the destination. Missing Pokémon leave empty slots in the template. Duplicates and other Pokémon that do not fit the template go to the reject boxes as space allows.
 
 ---
 
@@ -24,7 +24,7 @@ Arrange Pokémon in HOME according to a living dex template. The program scans b
 
 1. Choose a [Living Dex Style](#living-dex-styles) and set **Living Dex Starting Box**. The template determines how many consecutive boxes the living dex takes up.
 2. Set **Reject Box Range Start** and **Reject Box Range End**. Use a separate range with enough empty slots for duplicates and Pokémon excluded by the template or filters.
-3. Open your HOME boxes and go to **Living Dex Starting Box**. Use the box number shown at the bottom left of the screen.
+3. Open your HOME boxes and go to **Living Dex Starting Box**. The sorter checks the box number shown at the bottom left before scanning.
 4. Run with **Dry Run** enabled to review the planned layout. Return to **Living Dex Starting Box** before starting the run that moves your Pokémon.
 
 <img src="images/HomeBoxNumber.jpg" alt="Box number at the bottom left of the Pokémon HOME box screen">
@@ -48,7 +48,7 @@ The first box to scan for additional matches and use for duplicates and overflow
 
 #### Reject Box Range End
 
-The last box in the reject range, inclusive. Use an end number at least as high as the start. Keep the whole range outside the living dex boxes.
+The last box in the reject range, inclusive. Use an end number at least as high as the start. Keep the whole range outside the living dex boxes. Both ranges must fit within the available HOME boxes.
 
 #### Living Dex Style
 
@@ -72,15 +72,13 @@ Choose the language used for the Original Trainer (OT) name you want to match. C
 
 When an **OT Name Language** is selected, enter the exact trainer name you want to keep. The sorter uses the name it reads from the summary screen to decide which Pokémon can fill the template.
 
-### Timing and Output
+### Output
 
-#### Capture Card Delay
+#### Fast Swaps
 
-How long the program waits for the capture card feed to catch up after an input. The default is 400 ms.
+Leave this off to fill slots in order. This is the default and makes it easy to see how far the sorter got if you stop and resume.
 
-#### Pokémon Home App Delay
-
-How long the program allows HOME to respond to controller inputs. The default is 240 ms. If you have already tuned either delay in [Box Sorter](BoxSorter.md), use those values here too.
+Enable **Fast Swaps** to let the sorter fill slots out of order. It counts travel to each pickup and drop, including Box Spaces shortcuts, plus both Y presses. It uses the ordered route if that takes fewer presses. With **Dry Run** enabled, the log shows the estimated press counts for both methods.
 
 #### Output File
 
