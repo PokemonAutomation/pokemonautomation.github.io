@@ -388,6 +388,7 @@ See also: [Shiny Hunting Recommendations](PokemonLZA/ShinyHuntRecommendations.md
 | [Lucky Egg Farmer](PokemonFRLG/LuckyEggFarmer.md) {.nowrap}      |  Video + Audio   | All |
 | [Nugget Bridge Farmer](PokemonFRLG/NuggetBridgeFarmer.md) {.nowrap}               |  Video           | All |
 | [Pickup Farmer](PokemonFRLG/PickupFarmer.md) {.nowrap}                            |  Video           | All |
+| [Slot Machine Farmer (Beta)](PokemonFRLG/SlotMachineFarmer.md) {.nowrap}          |  Video           | All |
 | **Shiny Hunting:** |
 | [Gift Reset](PokemonFRLG/GiftReset.md) {.nowrap}                                  |  Video           | All |
 | [Legendary Reset](PokemonFRLG/LegendaryReset.md) {.nowrap}                        |  Video + Audio   | All |
