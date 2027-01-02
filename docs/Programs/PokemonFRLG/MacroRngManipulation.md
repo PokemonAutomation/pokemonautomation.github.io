@@ -1,6 +1,6 @@
 # Macro RNG Manipulation
 
-***The dev team is actively working on a dedicated RNG Manipulation program. As we want to deliver the best possible experience, development and testing take time. In the meantime, we hope this community macro guide helps bridge the gap.***
+***Pokémon Automation now has dedicated RNG Manipulation programs, see [Getting Started with Automated RNG Manipulation](./RngManipulationGuide.md). This community guide covers the macro-assisted approach.***
 
 RNG Manipulation in the Nintendo Switch version of **Pokémon Fire Red & Leaf Green** allows you to control which Pokémon you encounter, including their IVs, nature, and shininess. This guide covers the macro-assisted approach to RNG manipulation, which uses computer-timed button presses for greater precision than doing it by hand.
 
@@ -48,7 +48,7 @@ A precision timer built for Pokémon RNG manipulation. Used to hit your target i
 Finds your possible Secret IDs by brute-forcing combinations based on your Trainer ID and known encounters.
 
 **[Decimal to Hexadecimal Converter](https://www.rapidtables.com/convert/number/decimal-to-hex.html)**
-Converts decimal seed values to hex for input into other tools. Any converter will work — this is the one used in the starter video above.
+Converts decimal seed values to hex for input into other tools. Any converter will work — this is the one used in the starter video above. The [Aarrange converter](https://aarrange.com/decimal-to-hex) takes a whole list of seeds at once, one per line.
 
 ---
 
