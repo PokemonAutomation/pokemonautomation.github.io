@@ -2,9 +2,9 @@
 
 ## Program Description
 
-Play the Celadon Game Corner slot machines in LeafGreen and win coins. The program reads the reels from video and times each button press so the reels stop on 7-7-7 whenever the spin allows it.
+Win coins by playing the slot machines at the Celadon Game Corner. The program reads the reels from video and times each button press so the reels stop on 7-7-7 whenever the spin allows it.
 
-**This program is in beta and only supports LeafGreen.** It is listed under "Untested/Beta/WIP" in the FRLG programs list, which shows in beta builds.
+**This program is in beta.** In beta builds, look for it under "Untested/Beta/WIP" in the FRLG program list.
 
 <img src="images/SlotMachineFarmer.jpg">
 
@@ -25,10 +25,6 @@ It comes out well ahead on average, about +125 coins per spin. From almost no co
 
 1. Video Resolution: 1080p or higher
 2. [Game Settings](FRLGSettings.md): default borders / Game Box
-
-**Game Settings:**
-
-1. Version: LeafGreen
 
 **Other Setup:**
 
@@ -81,6 +77,6 @@ Go to the Switch Home to idle when finished.
 
 <hr>
 
-**Discord Server:** 
+**Discord Server:**
 
 [<img src="https://canary.discordapp.com/api/guilds/695809740428673034/widget.png?style=banner2">](https://discord.gg/cQ4gWxN)
